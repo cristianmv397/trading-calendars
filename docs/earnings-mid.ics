@@ -8,9 +8,9 @@ X-WR-CALNAME:Resultados trimestrales — Mid Cap (>2.000M$)
 X-WR-TIMEZONE:America/New_York
 BEGIN:VTIMEZONE
 TZID:America/New_York
-COMMENT:This timezone only works from 2026-11-29 to 2027-03-30.
+COMMENT:This timezone only works from 2026-12-06 to 2027-03-30.
 BEGIN:STANDARD
-DTSTART:20261129T000000
+DTSTART:20261206T000000
 TZNAME:EST
 TZOFFSETFROM:-0500
 TZOFFSETTO:-0500
@@ -23,2768 +23,4265 @@ TZOFFSETTO:-0400
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:CHA — resultados (confirmado\, antes de apertura)
-DTSTART;TZID=America/New_York:20261130T080000
-DTEND;TZID=America/New_York:20261130T081500
-DTSTAMP:20261130T162059Z
-UID:CHA-2026-Q3@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: CHA\nNombre: Chagee Holdings Limited\nFuente: nasdaq\n
- Estado: confirmado\nEPS estimado: $0.33\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:RBRK — resultados (confirmado\, tras el cierre)
-DTSTART;TZID=America/New_York:20261130T161500
-DTEND;TZID=America/New_York:20261130T163000
-DTSTAMP:20261130T162059Z
-UID:RBRK-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: RBRK\nNombre: Rubrik\, Inc.\nFuente: nasdaq\nEstado: c
- onfirmado\nEPS estimado: ($0.38)\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ASAN — resultados (confirmado\, tras el cierre)
-DTSTART;TZID=America/New_York:20261201T161500
-DTEND;TZID=America/New_York:20261201T163000
-DTSTAMP:20261130T162059Z
-UID:ASAN-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: ASAN\nNombre: Asana\, Inc.\nFuente: nasdaq\nEstado: co
- nfirmado\nEPS estimado: ($0.17)\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BHP — resultados (confirmado)
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-DTSTAMP:20261130T162059Z
-UID:BHP-2026-Q3@trading-calendars
-SEQUENCE:2
-DESCRIPTION:Ticker: BHP\nNombre: BHP Group Limited\nFuente: nasdaq\nEstado
- : confirmado\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BOX — resultados (confirmado\, tras el cierre)
-DTSTART;TZID=America/New_York:20261201T161500
-DTEND;TZID=America/New_York:20261201T163000
-DTSTAMP:20261130T162059Z
-UID:BOX-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: BOX\nNombre: Box\, Inc.\nFuente: nasdaq\nEstado: confi
- rmado\nEPS estimado: $0.09\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CPRT — resultados (confirmado\, antes de apertura)
-DTSTART;TZID=America/New_York:20261201T080000
-DTEND;TZID=America/New_York:20261201T081500
-DTSTAMP:20261130T162059Z
-UID:CPRT-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: CPRT\nNombre: Copart\, Inc.\nFuente: nasdaq\nEstado: c
- onfirmado\nEPS estimado: $0.40\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CRDO — resultados (confirmado\, tras el cierre)
-DTSTART;TZID=America/New_York:20261201T161500
-DTEND;TZID=America/New_York:20261201T163000
-DTSTAMP:20261130T162059Z
-UID:CRDO-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: CRDO\nNombre: Credo Technology Group Holding Ltd\nFuen
- te: nasdaq\nEstado: confirmado\nEPS estimado: $1.03\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:GTLB — resultados (confirmado\, tras el cierre)
-DTSTART;TZID=America/New_York:20261201T161500
-DTEND;TZID=America/New_York:20261201T163000
-DTSTAMP:20261130T162059Z
-UID:GTLB-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: GTLB\nNombre: GitLab Inc.\nFuente: nasdaq\nEstado: con
- firmado\nEPS estimado: ($0.09)\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:HQY — resultados (confirmado\, tras el cierre)
-DTSTART;TZID=America/New_York:20261201T161500
-DTEND;TZID=America/New_York:20261201T163000
-DTSTAMP:20261130T162059Z
-UID:HQY-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: HQY\nNombre: HealthEquity\, Inc.\nFuente: nasdaq\nEsta
- do: confirmado\nEPS estimado: $0.96\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:MDB — resultados (confirmado\, tras el cierre)
-DTSTART;TZID=America/New_York:20261201T161500
-DTEND;TZID=America/New_York:20261201T163000
-DTSTAMP:20261130T162059Z
-UID:MDB-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: MDB\nNombre: MongoDB\, Inc.\nFuente: nasdaq\nEstado: c
- onfirmado\nEPS estimado: $0.08\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:MRVL — resultados (confirmado\, tras el cierre)
-DTSTART;TZID=America/New_York:20261201T161500
-DTEND;TZID=America/New_York:20261201T163000
-DTSTAMP:20261130T162059Z
-UID:MRVL-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: MRVL\nNombre: Marvell Technology\, Inc.\nFuente: nasda
- q\nEstado: confirmado\nEPS estimado: $0.79\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NCNO — resultados (confirmado\, tras el cierre)
-DTSTART;TZID=America/New_York:20261201T161500
-DTEND;TZID=America/New_York:20261201T163000
-DTSTAMP:20261130T162059Z
-UID:NCNO-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: NCNO\nNombre: nCino\, Inc.\nFuente: nasdaq\nEstado: co
- nfirmado\nEPS estimado: $0.16\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NIO — resultados (confirmado\, antes de apertura)
-DTSTART;TZID=America/New_York:20261201T080000
-DTEND;TZID=America/New_York:20261201T081500
-DTSTAMP:20261130T162059Z
-UID:NIO-2026-Q3@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: NIO\nNombre: NIO Inc.\nFuente: nasdaq\nEstado: confirm
- ado\nEPS estimado: ($0.03)\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NTAP — resultados (confirmado\, tras el cierre)
-DTSTART;TZID=America/New_York:20261201T161500
-DTEND;TZID=America/New_York:20261201T163000
-DTSTAMP:20261130T162059Z
-UID:NTAP-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: NTAP\nNombre: NetApp\, Inc.\nFuente: nasdaq\nEstado: c
- onfirmado\nEPS estimado: $2.14\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:OKTA — resultados (confirmado\, tras el cierre)
-DTSTART;TZID=America/New_York:20261201T161500
-DTEND;TZID=America/New_York:20261201T163000
-DTSTAMP:20261130T162059Z
-UID:OKTA-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: OKTA\nNombre: Okta\, Inc.\nFuente: nasdaq\nEstado: con
- firmado\nEPS estimado: $0.43\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:TCOM — resultados (confirmado\, tras el cierre)
-DTSTART;TZID=America/New_York:20261201T161500
-DTEND;TZID=America/New_York:20261201T163000
-DTSTAMP:20261130T162059Z
-UID:TCOM-2026-Q3@trading-calendars
-SEQUENCE:2
-DESCRIPTION:Ticker: TCOM\nNombre: Trip.com Group Limited\nFuente: nasdaq\n
- Estado: confirmado\nEPS estimado: $1.07\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AEO — resultados (confirmado\, tras el cierre)
-DTSTART;TZID=America/New_York:20261202T161500
-DTEND;TZID=America/New_York:20261202T163000
-DTSTAMP:20261130T162059Z
-UID:AEO-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: AEO\nNombre: American Eagle Outfitters\, Inc.\nFuente:
-  nasdaq\nEstado: confirmado\nEPS estimado: $0.49\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BMO — resultados (confirmado\, antes de apertura)
-DTSTART;TZID=America/New_York:20261202T080000
-DTEND;TZID=America/New_York:20261202T081500
-DTSTAMP:20261130T162059Z
-UID:BMO-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: BMO\nNombre: Bank Of Montreal\nFuente: nasdaq\nEstado:
-  confirmado\nEPS estimado: $2.66\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BNS — resultados (confirmado\, antes de apertura)
-DTSTART;TZID=America/New_York:20261202T080000
-DTEND;TZID=America/New_York:20261202T081500
-DTSTAMP:20261130T162059Z
-UID:BNS-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: BNS\nNombre: Bank of Nova Scotia (The)\nFuente: nasdaq
- \nEstado: confirmado\nEPS estimado: $1.54\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CRM — resultados (confirmado\, tras el cierre)
-DTSTART;TZID=America/New_York:20261202T161500
-DTEND;TZID=America/New_York:20261202T163000
-DTSTAMP:20261130T162059Z
-UID:CRM-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: CRM\nNombre: Salesforce\, Inc.\nFuente: nasdaq\nEstado
- : confirmado\nEPS estimado: $2.41\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DCI — resultados (confirmado\, antes de apertura)
-DTSTART;TZID=America/New_York:20261202T080000
-DTEND;TZID=America/New_York:20261202T081500
-DTSTAMP:20261130T162059Z
-UID:DCI-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: DCI\nNombre: Donaldson Company\, Inc.\nFuente: nasdaq\
- nEstado: confirmado\nEPS estimado: $0.97\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DSGX — resultados (confirmado\, tras el cierre)
-DTSTART;TZID=America/New_York:20261202T161500
-DTEND;TZID=America/New_York:20261202T163000
-DTSTAMP:20261130T162059Z
-UID:DSGX-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: DSGX\nNombre: The Descartes Systems Group Inc.\nFuente
- : nasdaq\nEstado: confirmado\nEPS estimado: $0.61\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FIVE — resultados (confirmado\, tras el cierre)
-DTSTART;TZID=America/New_York:20261202T161500
-DTEND;TZID=America/New_York:20261202T163000
-DTSTAMP:20261130T162059Z
-UID:FIVE-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: FIVE\nNombre: Five Below\, Inc.\nFuente: nasdaq\nEstad
- o: confirmado\nEPS estimado: $1.17\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:KEN — resultados (confirmado)
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-DTSTAMP:20261130T162059Z
-UID:KEN-2026-Q3@trading-calendars
-SEQUENCE:0
-DESCRIPTION:Ticker: KEN\nNombre: Kenon Holdings Ltd.\nFuente: nasdaq\nEsta
- do: confirmado\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:M — resultados (confirmado\, antes de apertura)
-DTSTART;TZID=America/New_York:20261202T080000
-DTEND;TZID=America/New_York:20261202T081500
-DTSTAMP:20261130T162059Z
-UID:M-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: M\nNombre: Macy's Inc\nFuente: nasdaq\nEstado: confirm
- ado\nEPS estimado: ($0.16)\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NTSK — resultados (confirmado\, tras el cierre)
-DTSTART;TZID=America/New_York:20261202T161500
-DTEND;TZID=America/New_York:20261202T163000
-DTSTAMP:20261130T162059Z
-UID:NTSK-2026-Q4@trading-calendars
-SEQUENCE:0
-DESCRIPTION:Ticker: NTSK\nNombre: Netskope\, Inc.\nFuente: nasdaq\nEstado:
-  confirmado\nEPS estimado: ($0.21)\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SIG — resultados (confirmado\, antes de apertura)
-DTSTART;TZID=America/New_York:20261202T080000
-DTEND;TZID=America/New_York:20261202T081500
-DTSTAMP:20261130T162059Z
-UID:SIG-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: SIG\nNombre: Signet Jewelers Limited\nFuente: nasdaq\n
- Estado: confirmado\nEPS estimado: $0.84\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SNOW — resultados (confirmado\, tras el cierre)
-DTSTART;TZID=America/New_York:20261202T161500
-DTEND;TZID=America/New_York:20261202T163000
-DTSTAMP:20261130T162059Z
-UID:SNOW-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: SNOW\nNombre: Snowflake Inc.\nFuente: nasdaq\nEstado: 
- confirmado\nEPS estimado: ($0.32)\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:VFS — resultados (confirmado\, antes de apertura)
-DTSTART;TZID=America/New_York:20261202T080000
-DTEND;TZID=America/New_York:20261202T081500
-DTSTAMP:20261130T162059Z
-UID:VFS-2026-Q3@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: VFS\nNombre: VinFast Auto Ltd.\nFuente: nasdaq\nEstado
- : confirmado\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AGX — resultados (confirmado\, tras el cierre)
-DTSTART;TZID=America/New_York:20261203T161500
-DTEND;TZID=America/New_York:20261203T163000
-DTSTAMP:20261130T162059Z
-UID:AGX-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: AGX\nNombre: Argan\, Inc.\nFuente: nasdaq\nEstado: con
- firmado\nEPS estimado: $3.39\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CM — resultados (confirmado\, antes de apertura)
-DTSTART;TZID=America/New_York:20261203T080000
-DTEND;TZID=America/New_York:20261203T081500
-DTSTAMP:20261130T162059Z
-UID:CM-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: CM\nNombre: Canadian Imperial Bank of Commerce\nFuente
- : nasdaq\nEstado: confirmado\nEPS estimado: $1.73\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:COO — resultados (confirmado\, tras el cierre)
-DTSTART;TZID=America/New_York:20261203T161500
-DTEND;TZID=America/New_York:20261203T163000
-DTSTAMP:20261130T162059Z
-UID:COO-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: COO\nNombre: The Cooper Companies\, Inc.\nFuente: nasd
- aq\nEstado: confirmado\nEPS estimado: $1.07\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DG — resultados (confirmado\, antes de apertura)
-DTSTART;TZID=America/New_York:20261203T080000
-DTEND;TZID=America/New_York:20261203T081500
-DTSTAMP:20261130T162059Z
-UID:DG-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: DG\nNombre: Dollar General Corporation\nFuente: nasdaq
- \nEstado: confirmado\nEPS estimado: $1.40\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DOCU — resultados (confirmado\, tras el cierre)
-DTSTART;TZID=America/New_York:20261203T161500
-DTEND;TZID=America/New_York:20261203T163000
-DTSTAMP:20261130T162059Z
-UID:DOCU-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: DOCU\nNombre: DocuSign\, Inc.\nFuente: nasdaq\nEstado:
-  confirmado\nEPS estimado: $0.53\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DOO — resultados (confirmado\, antes de apertura)
-DTSTART;TZID=America/New_York:20261203T080000
-DTEND;TZID=America/New_York:20261203T081500
-DTSTAMP:20261130T162059Z
-UID:DOO-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: DOO\nNombre: BRP Inc.\nFuente: nasdaq\nEstado: confirm
- ado\nEPS estimado: $0.56\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:GWRE — resultados (confirmado\, tras el cierre)
-DTSTART;TZID=America/New_York:20261203T161500
-DTEND;TZID=America/New_York:20261203T163000
-DTSTAMP:20261130T162059Z
-UID:GWRE-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: GWRE\nNombre: Guidewire Software\, Inc.\nFuente: nasda
- q\nEstado: confirmado\nEPS estimado: $0.36\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:HRL — resultados (confirmado\, antes de apertura)
-DTSTART;TZID=America/New_York:20261203T080000
-DTEND;TZID=America/New_York:20261203T081500
-DTSTAMP:20261130T162059Z
-UID:HRL-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: HRL\nNombre: Hormel Foods Corporation\nFuente: nasdaq\
- nEstado: confirmado\nEPS estimado: $0.38\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:IOT — resultados (confirmado\, tras el cierre)
-DTSTART;TZID=America/New_York:20261203T161500
-DTEND;TZID=America/New_York:20261203T163000
-DTSTAMP:20261130T162059Z
-UID:IOT-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: IOT\nNombre: Samsara Inc.\nFuente: nasdaq\nEstado: con
- firmado\nEPS estimado: $0.03\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:KR — resultados (confirmado\, antes de apertura)
-DTSTART;TZID=America/New_York:20261203T080000
-DTEND;TZID=America/New_York:20261203T081500
-DTSTAMP:20261130T162059Z
-UID:KR-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: KR\nNombre: Kroger Company (The)\nFuente: nasdaq\nEsta
- do: confirmado\nEPS estimado: $1.17\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:PATH — resultados (confirmado\, tras el cierre)
-DTSTART;TZID=America/New_York:20261203T161500
-DTEND;TZID=America/New_York:20261203T163000
-DTSTAMP:20261130T162059Z
-UID:PATH-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: PATH\nNombre: UiPath\, Inc.\nFuente: nasdaq\nEstado: c
- onfirmado\nEPS estimado: $0.10\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:PVH — resultados (confirmado\, antes de apertura)
-DTSTART;TZID=America/New_York:20261203T080000
-DTEND;TZID=America/New_York:20261203T081500
-DTSTAMP:20261130T162059Z
-UID:PVH-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: PVH\nNombre: PVH Corp.\nFuente: nasdaq\nEstado: confir
- mado\nEPS estimado: $2.60\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:RY — resultados (confirmado\, antes de apertura)
-DTSTART;TZID=America/New_York:20261203T080000
-DTEND;TZID=America/New_York:20261203T081500
-DTSTAMP:20261130T162059Z
-UID:RY-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: RY\nNombre: Royal Bank Of Canada\nFuente: nasdaq\nEsta
- do: confirmado\nEPS estimado: $2.94\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:S — resultados (confirmado\, tras el cierre)
-DTSTART;TZID=America/New_York:20261203T161500
-DTEND;TZID=America/New_York:20261203T163000
-DTSTAMP:20261130T162059Z
-UID:S-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: S\nNombre: SentinelOne\, Inc.\nFuente: nasdaq\nEstado:
-  confirmado\nEPS estimado: ($0.11)\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SAIC — resultados (confirmado\, antes de apertura)
-DTSTART;TZID=America/New_York:20261203T080000
-DTEND;TZID=America/New_York:20261203T081500
-DTSTAMP:20261130T162059Z
-UID:SAIC-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: SAIC\nNombre: Science Applications International Corpo
- ration\nFuente: nasdaq\nEstado: confirmado\nEPS estimado: $2.33\nGenerado:
-  2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:TD — resultados (confirmado\, antes de apertura)
-DTSTART;TZID=America/New_York:20261203T080000
-DTEND;TZID=America/New_York:20261203T081500
-DTSTAMP:20261130T162059Z
-UID:TD-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: TD\nNombre: Toronto Dominion Bank (The)\nFuente: nasda
- q\nEstado: confirmado\nEPS estimado: $1.76\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:TTAN — resultados (confirmado\, tras el cierre)
-DTSTART;TZID=America/New_York:20261203T161500
-DTEND;TZID=America/New_York:20261203T163000
-DTSTAMP:20261130T162059Z
-UID:TTAN-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: TTAN\nNombre: ServiceTitan\, Inc.\nFuente: nasdaq\nEst
- ado: confirmado\nEPS estimado: ($0.20)\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ULTA — resultados (confirmado\, tras el cierre)
-DTSTART;TZID=America/New_York:20261203T161500
-DTEND;TZID=America/New_York:20261203T163000
-DTSTAMP:20261130T162059Z
-UID:ULTA-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: ULTA\nNombre: Ulta Beauty\, Inc.\nFuente: nasdaq\nEsta
- do: confirmado\nEPS estimado: $5.65\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:VEEV — resultados (confirmado\, tras el cierre)
-DTSTART;TZID=America/New_York:20261203T161500
-DTEND;TZID=America/New_York:20261203T163000
-DTSTAMP:20261130T162059Z
-UID:VEEV-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: VEEV\nNombre: Veeva Systems Inc.\nFuente: nasdaq\nEsta
- do: confirmado\nEPS estimado: $1.68\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:VSXY — resultados (confirmado\, antes de apertura)
-DTSTART;TZID=America/New_York:20261203T080000
-DTEND;TZID=America/New_York:20261203T081500
-DTSTAMP:20261130T162059Z
-UID:VSXY-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: VSXY\nNombre: Victorias Secret & Co.\nFuente: nasdaq\n
- Estado: confirmado\nEPS estimado: $0.04\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:WLY — resultados (confirmado)
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-DTSTAMP:20261130T162059Z
-UID:WLY-2026-Q4@trading-calendars
-SEQUENCE:0
-DESCRIPTION:Ticker: WLY\nNombre: John Wiley & Sons\, Inc.\nFuente: nasdaq\
- nEstado: confirmado\nEPS estimado: $1.24\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:WLYB — resultados (confirmado)
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-DTSTAMP:20261130T162059Z
-UID:WLYB-2026-Q4@trading-calendars
-SEQUENCE:0
-DESCRIPTION:Ticker: WLYB\nNombre: John Wiley & Sons\, Inc.\nFuente: nasdaq
- \nEstado: confirmado\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:KT — resultados (confirmado)
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-DTSTAMP:20261130T162059Z
-UID:KT-2026-Q3@trading-calendars
-SEQUENCE:2
-DESCRIPTION:Ticker: KT\nNombre: KT Corporation\nFuente: nasdaq\nEstado: co
- nfirmado\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:TOL — resultados (confirmado\, tras el cierre)
 DTSTART;TZID=America/New_York:20261207T161500
 DTEND;TZID=America/New_York:20261207T163000
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:TOL-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: TOL\nNombre: Toll Brothers\, Inc.\nFuente: nasdaq\nEst
- ado: confirmado\nEPS estimado: $4.89\nGenerado: 2026-11-30
+ ado: confirmado\nEPS estimado: $4.88\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ASO — resultados (confirmado\, antes de apertura)
 DTSTART;TZID=America/New_York:20261208T080000
 DTEND;TZID=America/New_York:20261208T081500
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:ASO-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: ASO\nNombre: Academy Sports and Outdoors\, Inc.\nFuent
- e: nasdaq\nEstado: confirmado\nEPS estimado: $1.21\nGenerado: 2026-11-30
+ e: nasdaq\nEstado: confirmado\nEPS estimado: $1.22\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AVAV — resultados (confirmado\, tras el cierre)
 DTSTART;TZID=America/New_York:20261208T161500
 DTEND;TZID=America/New_York:20261208T163000
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:AVAV-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: AVAV\nNombre: AeroVironment\, Inc.\nFuente: nasdaq\nEs
- tado: confirmado\nEPS estimado: $0.46\nGenerado: 2026-11-30
+ tado: confirmado\nEPS estimado: $0.46\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AZO — resultados (confirmado\, antes de apertura)
 DTSTART;TZID=America/New_York:20261208T080000
 DTEND;TZID=America/New_York:20261208T081500
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:AZO-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: AZO\nNombre: AutoZone\, Inc.\nFuente: nasdaq\nEstado: 
- confirmado\nEPS estimado: $36.04\nGenerado: 2026-11-30
+ confirmado\nEPS estimado: $36.06\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BHP — resultados (confirmado)
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+DTSTAMP:20261207T163004Z
+UID:BHP-2026-Q3@trading-calendars
+SEQUENCE:3
+DESCRIPTION:Ticker: BHP\nNombre: BHP Group Limited\nFuente: nasdaq\nEstado
+ : confirmado\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BRC — resultados (confirmado\, antes de apertura)
 DTSTART;TZID=America/New_York:20261208T080000
 DTEND;TZID=America/New_York:20261208T081500
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:BRC-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: BRC\nNombre: Brady Corporation\nFuente: nasdaq\nEstado
- : confirmado\nGenerado: 2026-11-30
+ : confirmado\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BRZE — resultados (confirmado\, tras el cierre)
 DTSTART;TZID=America/New_York:20261208T161500
 DTEND;TZID=America/New_York:20261208T163000
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:BRZE-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: BRZE\nNombre: Braze\, Inc.\nFuente: nasdaq\nEstado: co
- nfirmado\nEPS estimado: ($0.22)\nGenerado: 2026-11-30
+ nfirmado\nEPS estimado: ($0.22)\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CASY — resultados (confirmado\, tras el cierre)
 DTSTART;TZID=America/New_York:20261208T161500
 DTEND;TZID=America/New_York:20261208T163000
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:CASY-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: CASY\nNombre: Caseys General Stores\, Inc.\nFuente: na
- sdaq\nEstado: confirmado\nEPS estimado: $5.92\nGenerado: 2026-11-30
+ sdaq\nEstado: confirmado\nEPS estimado: $5.78\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CNM — resultados (confirmado\, antes de apertura)
 DTSTART;TZID=America/New_York:20261208T080000
 DTEND;TZID=America/New_York:20261208T081500
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:CNM-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: CNM\nNombre: Core & Main\, Inc.\nFuente: nasdaq\nEstad
- o: confirmado\nEPS estimado: $0.86\nGenerado: 2026-11-30
+ o: confirmado\nEPS estimado: $0.86\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:GME — resultados (confirmado)
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:GME-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: GME\nNombre: GameStop Corporation\nFuente: nasdaq\nEst
- ado: confirmado\nEPS estimado: $0.20\nGenerado: 2026-11-30
+ ado: confirmado\nEPS estimado: $0.20\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:KFY — resultados (confirmado)
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-DTSTAMP:20261130T162059Z
+SUMMARY:KFY — resultados (confirmado\, antes de apertura)
+DTSTART;TZID=America/New_York:20261208T080000
+DTEND;TZID=America/New_York:20261208T081500
+DTSTAMP:20261207T163004Z
 UID:KFY-2026-Q4@trading-calendars
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Ticker: KFY\nNombre: Korn Ferry\nFuente: nasdaq\nEstado: confi
- rmado\nEPS estimado: $1.36\nGenerado: 2026-11-30
+ rmado\nEPS estimado: $1.36\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:LULU — resultados (confirmado\, tras el cierre)
 DTSTART;TZID=America/New_York:20261208T161500
 DTEND;TZID=America/New_York:20261208T163000
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:LULU-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: LULU\nNombre: lululemon athletica inc.\nFuente: nasdaq
- \nEstado: confirmado\nEPS estimado: $0.98\nGenerado: 2026-11-30
+ \nEstado: confirmado\nEPS estimado: $0.99\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:NAVN — resultados (confirmado\, tras el cierre)
 DTSTART;TZID=America/New_York:20261208T161500
 DTEND;TZID=America/New_York:20261208T163000
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:NAVN-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: NAVN\nNombre: Navan\, Inc.\nFuente: nasdaq\nEstado: co
- nfirmado\nEPS estimado: ($0.01)\nGenerado: 2026-11-30
+ nfirmado\nEPS estimado: ($0.01)\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OLLI — resultados (confirmado\, antes de apertura)
 DTSTART;TZID=America/New_York:20261208T080000
 DTEND;TZID=America/New_York:20261208T081500
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:OLLI-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: OLLI\nNombre: Ollie's Bargain Outlet Holdings\, Inc.\n
- Fuente: nasdaq\nEstado: confirmado\nEPS estimado: $0.77\nGenerado: 2026-11
- -30
+ Fuente: nasdaq\nEstado: confirmado\nEPS estimado: $0.77\nGenerado: 2026-12
+ -07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SAIL — resultados (confirmado\, antes de apertura)
 DTSTART;TZID=America/New_York:20261208T080000
 DTEND;TZID=America/New_York:20261208T081500
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:SAIL-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: SAIL\nNombre: SailPoint\, Inc.\nFuente: nasdaq\nEstado
- : confirmado\nEPS estimado: $0.08\nGenerado: 2026-11-30
+ : confirmado\nEPS estimado: $0.08\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SNPS — resultados (confirmado\, tras el cierre)
 DTSTART;TZID=America/New_York:20261208T161500
 DTEND;TZID=America/New_York:20261208T163000
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:SNPS-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: SNPS\nNombre: Synopsys\, Inc.\nFuente: nasdaq\nEstado:
-  confirmado\nEPS estimado: $3.09\nGenerado: 2026-11-30
+  confirmado\nEPS estimado: $3.09\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SUNB — resultados (confirmado\, antes de apertura)
 DTSTART;TZID=America/New_York:20261208T080000
 DTEND;TZID=America/New_York:20261208T081500
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:SUNB-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: SUNB\nNombre: Sunbelt Rentals Holdings\, Inc.\nFuente:
-  nasdaq\nEstado: confirmado\nEPS estimado: $1.16\nGenerado: 2026-11-30
+  nasdaq\nEstado: confirmado\nEPS estimado: $1.16\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:THO — resultados (confirmado\, antes de apertura)
 DTSTART;TZID=America/New_York:20261208T080000
 DTEND;TZID=America/New_York:20261208T081500
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:THO-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: THO\nNombre: Thor Industries\, Inc.\nFuente: nasdaq\nE
- stado: confirmado\nEPS estimado: $0.17\nGenerado: 2026-11-30
+ stado: confirmado\nEPS estimado: $0.17\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:UNFI — resultados (confirmado\, antes de apertura)
 DTSTART;TZID=America/New_York:20261208T080000
 DTEND;TZID=America/New_York:20261208T081500
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:UNFI-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: UNFI\nNombre: United Natural Foods\, Inc.\nFuente: nas
- daq\nEstado: confirmado\nEPS estimado: $0.67\nGenerado: 2026-11-30
+ daq\nEstado: confirmado\nEPS estimado: $0.67\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:WLY — resultados (confirmado\, antes de apertura)
+DTSTART;TZID=America/New_York:20261208T080000
+DTEND;TZID=America/New_York:20261208T081500
+DTSTAMP:20261207T163004Z
+UID:WLY-2026-Q4@trading-calendars
+SEQUENCE:1
+DESCRIPTION:Ticker: WLY\nNombre: John Wiley & Sons\, Inc.\nFuente: nasdaq\
+ nEstado: confirmado\nEPS estimado: $1.24\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:WLYB — resultados (confirmado\, antes de apertura)
+DTSTART;TZID=America/New_York:20261208T080000
+DTEND;TZID=America/New_York:20261208T081500
+DTSTAMP:20261207T163004Z
+UID:WLYB-2026-Q4@trading-calendars
+SEQUENCE:1
+DESCRIPTION:Ticker: WLYB\nNombre: John Wiley & Sons\, Inc.\nFuente: nasdaq
+ \nEstado: confirmado\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ADBE — resultados (confirmado\, tras el cierre)
 DTSTART;TZID=America/New_York:20261209T161500
 DTEND;TZID=America/New_York:20261209T163000
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:ADBE-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: ADBE\nNombre: Adobe Inc.\nFuente: nasdaq\nEstado: conf
- irmado\nEPS estimado: $5.11\nGenerado: 2026-11-30
+ irmado\nEPS estimado: $5.11\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AVGO — resultados (confirmado\, tras el cierre)
 DTSTART;TZID=America/New_York:20261209T161500
 DTEND;TZID=America/New_York:20261209T163000
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:AVGO-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: AVGO\nNombre: Broadcom Inc.\nFuente: nasdaq\nEstado: c
- onfirmado\nEPS estimado: $3.45\nGenerado: 2026-11-30
+ onfirmado\nEPS estimado: $3.45\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CHWY — resultados (confirmado\, antes de apertura)
 DTSTART;TZID=America/New_York:20261209T080000
 DTEND;TZID=America/New_York:20261209T081500
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:CHWY-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: CHWY\nNombre: Chewy\, Inc.\nFuente: nasdaq\nEstado: co
- nfirmado\nEPS estimado: $0.20\nGenerado: 2026-11-30
+ nfirmado\nEPS estimado: $0.19\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CPB — resultados (confirmado\, antes de apertura)
 DTSTART;TZID=America/New_York:20261209T080000
 DTEND;TZID=America/New_York:20261209T081500
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:CPB-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: CPB\nNombre: The Campbell's Company\nFuente: nasdaq\nE
- stado: confirmado\nEPS estimado: $0.44\nGenerado: 2026-11-30
+ stado: confirmado\nEPS estimado: $0.44\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:KEN — resultados (confirmado)
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+DTSTAMP:20261207T163004Z
+UID:KEN-2026-Q3@trading-calendars
+SEQUENCE:1
+DESCRIPTION:Ticker: KEN\nNombre: Kenon Holdings Ltd.\nFuente: nasdaq\nEsta
+ do: confirmado\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:MTN — resultados (confirmado\, tras el cierre)
 DTSTART;TZID=America/New_York:20261209T161500
 DTEND;TZID=America/New_York:20261209T163000
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:MTN-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: MTN\nNombre: Vail Resorts\, Inc.\nFuente: nasdaq\nEsta
- do: confirmado\nEPS estimado: ($5.42)\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UEC — resultados (confirmado)
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-DTSTAMP:20261130T162059Z
-UID:UEC-2026-Q4@trading-calendars
-SEQUENCE:0
-DESCRIPTION:Ticker: UEC\nNombre: Uranium Energy Corp.\nFuente: nasdaq\nEst
- ado: confirmado\nEPS estimado: ($0.09)\nGenerado: 2026-11-30
+ do: confirmado\nEPS estimado: ($5.42)\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BIRK — resultados (confirmado\, antes de apertura)
 DTSTART;TZID=America/New_York:20261210T080000
 DTEND;TZID=America/New_York:20261210T081500
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:BIRK-2026-Q3@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: BIRK\nNombre: Birkenstock Holding plc\nFuente: nasdaq\
- nEstado: confirmado\nEPS estimado: $0.51\nGenerado: 2026-11-30
+ nEstado: confirmado\nEPS estimado: $0.51\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CIEN — resultados (confirmado\, antes de apertura)
 DTSTART;TZID=America/New_York:20261210T080000
 DTEND;TZID=America/New_York:20261210T081500
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:CIEN-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: CIEN\nNombre: Ciena Corporation\nFuente: nasdaq\nEstad
- o: confirmado\nEPS estimado: $1.77\nGenerado: 2026-11-30
+ o: confirmado\nEPS estimado: $1.77\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:COST — resultados (confirmado\, tras el cierre)
 DTSTART;TZID=America/New_York:20261210T161500
 DTEND;TZID=America/New_York:20261210T163000
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:COST-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: COST\nNombre: Costco Wholesale Corporation\nFuente: na
- sdaq\nEstado: confirmado\nEPS estimado: $4.89\nGenerado: 2026-11-30
+ sdaq\nEstado: confirmado\nEPS estimado: $4.90\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:FIZZ — resultados (confirmado)
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:FIZZ-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: FIZZ\nNombre: National Beverage Corp.\nFuente: nasdaq\
- nEstado: confirmado\nGenerado: 2026-11-30
+ nEstado: confirmado\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:PL — resultados (confirmado\, tras el cierre)
 DTSTART;TZID=America/New_York:20261210T161500
 DTEND;TZID=America/New_York:20261210T163000
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:PL-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: PL\nNombre: Planet Labs PBC\nFuente: nasdaq\nEstado: c
- onfirmado\nEPS estimado: ($0.08)\nGenerado: 2026-11-30
+ onfirmado\nEPS estimado: ($0.08)\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:RH — resultados (confirmado)
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-DTSTAMP:20261130T162059Z
-UID:RH-2026-Q4@trading-calendars
-SEQUENCE:0
-DESCRIPTION:Ticker: RH\nNombre: RH\nFuente: nasdaq\nEstado: confirmado\nEP
- S estimado: $0.67\nGenerado: 2026-11-30
+SUMMARY:UEC — resultados (confirmado\, antes de apertura)
+DTSTART;TZID=America/New_York:20261210T080000
+DTEND;TZID=America/New_York:20261210T081500
+DTSTAMP:20261207T163004Z
+UID:UEC-2026-Q4@trading-calendars
+SEQUENCE:1
+DESCRIPTION:Ticker: UEC\nNombre: Uranium Energy Corp.\nFuente: nasdaq\nEst
+ ado: confirmado\nEPS estimado: ($0.09)\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ABVX — resultados (confirmado\, tras el cierre)
 DTSTART;TZID=America/New_York:20261214T161500
 DTEND;TZID=America/New_York:20261214T163000
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:ABVX-2026-Q3@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: ABVX\nNombre: Abivax SA\nFuente: nasdaq\nEstado: confi
- rmado\nEPS estimado: ($1.27)\nGenerado: 2026-11-30
+ rmado\nEPS estimado: ($1.27)\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ORCL — resultados (confirmado\, tras el cierre)
 DTSTART;TZID=America/New_York:20261214T161500
 DTEND;TZID=America/New_York:20261214T163000
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:ORCL-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: ORCL\nNombre: Oracle Corporation\nFuente: nasdaq\nEsta
- do: confirmado\nEPS estimado: $1.56\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:LEN — resultados (confirmado)
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-DTSTAMP:20261130T162059Z
-UID:LEN-2026-Q4@trading-calendars
-SEQUENCE:0
-DESCRIPTION:Ticker: LEN\nNombre: Lennar Corporation\nFuente: nasdaq\nEstad
- o: confirmado\nEPS estimado: $1.44\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:LEN.B — resultados (confirmado)
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-DTSTAMP:20261130T162059Z
-UID:LEN.B-2026-Q4@trading-calendars
-SEQUENCE:0
-DESCRIPTION:Ticker: LEN.B\nNombre: Lennar Corporation\nFuente: nasdaq\nEst
- ado: confirmado\nGenerado: 2026-11-30
+ do: confirmado\nEPS estimado: $1.56\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:NDSN — resultados (confirmado\, tras el cierre)
 DTSTART;TZID=America/New_York:20261215T161500
 DTEND;TZID=America/New_York:20261215T163000
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:NDSN-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: NDSN\nNombre: Nordson Corporation\nFuente: nasdaq\nEst
- ado: confirmado\nEPS estimado: $3.46\nGenerado: 2026-11-30
+ ado: confirmado\nEPS estimado: $3.46\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:WOR — resultados (confirmado\, tras el cierre)
 DTSTART;TZID=America/New_York:20261215T161500
 DTEND;TZID=America/New_York:20261215T163000
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:WOR-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: WOR\nNombre: Worthington Enterprises\, Inc.\nFuente: n
- asdaq\nEstado: confirmado\nEPS estimado: $0.70\nGenerado: 2026-11-30
+ asdaq\nEstado: confirmado\nEPS estimado: $0.70\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ABM — resultados (confirmado)
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-DTSTAMP:20261130T162059Z
+SUMMARY:ABM — resultados (confirmado\, antes de apertura)
+DTSTART;TZID=America/New_York:20261216T080000
+DTEND;TZID=America/New_York:20261216T081500
+DTSTAMP:20261207T163004Z
 UID:ABM-2026-Q4@trading-calendars
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Ticker: ABM\nNombre: ABM Industries Incorporated\nFuente: nasd
- aq\nEstado: confirmado\nEPS estimado: $1.24\nGenerado: 2026-11-30
+ aq\nEstado: confirmado\nEPS estimado: $1.24\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:EPAC — resultados (confirmado)
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-DTSTAMP:20261130T162059Z
-UID:EPAC-2026-Q4@trading-calendars
-SEQUENCE:0
-DESCRIPTION:Ticker: EPAC\nNombre: Enerpac Tool Group Corp.\nFuente: nasdaq
- \nEstado: confirmado\nEPS estimado: $0.34\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:JBL — resultados (confirmado)
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-DTSTAMP:20261130T162059Z
+SUMMARY:JBL — resultados (confirmado\, antes de apertura)
+DTSTART;TZID=America/New_York:20261216T080000
+DTEND;TZID=America/New_York:20261216T081500
+DTSTAMP:20261207T163004Z
 UID:JBL-2026-Q4@trading-calendars
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Ticker: JBL\nNombre: Jabil Inc.\nFuente: nasdaq\nEstado: confi
- rmado\nEPS estimado: $3.64\nGenerado: 2026-11-30
+ rmado\nEPS estimado: $3.64\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LEN — resultados (confirmado\, tras el cierre)
+DTSTART;TZID=America/New_York:20261216T161500
+DTEND;TZID=America/New_York:20261216T163000
+DTSTAMP:20261207T163004Z
+UID:LEN-2026-Q4@trading-calendars
+SEQUENCE:1
+DESCRIPTION:Ticker: LEN\nNombre: Lennar Corporation\nFuente: nasdaq\nEstad
+ o: confirmado\nEPS estimado: $1.44\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LEN.B — resultados (confirmado\, tras el cierre)
+DTSTART;TZID=America/New_York:20261216T161500
+DTEND;TZID=America/New_York:20261216T163000
+DTSTAMP:20261207T163004Z
+UID:LEN.B-2026-Q4@trading-calendars
+SEQUENCE:1
+DESCRIPTION:Ticker: LEN.B\nNombre: Lennar Corporation\nFuente: nasdaq\nEst
+ ado: confirmado\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:TTC — resultados (confirmado\, antes de apertura)
 DTSTART;TZID=America/New_York:20261216T080000
 DTEND;TZID=America/New_York:20261216T081500
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:TTC-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: TTC\nNombre: Toro Company (The)\nFuente: nasdaq\nEstad
- o: confirmado\nEPS estimado: $0.97\nGenerado: 2026-11-30
+ o: confirmado\nEPS estimado: $0.97\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:WS — resultados (confirmado)
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+DTSTAMP:20261207T163004Z
+UID:WS-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: WS\nNombre: Worthington Steel\, Inc.\nFuente: nasdaq\n
+ Estado: confirmado\nEPS estimado: $0.99\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ACN — resultados (confirmado\, antes de apertura)
 DTSTART;TZID=America/New_York:20261217T080000
 DTEND;TZID=America/New_York:20261217T081500
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:ACN-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: ACN\nNombre: Accenture plc\nFuente: nasdaq\nEstado: co
- nfirmado\nEPS estimado: $3.91\nGenerado: 2026-11-30
+ nfirmado\nEPS estimado: $3.90\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BB — resultados (confirmado\, antes de apertura)
 DTSTART;TZID=America/New_York:20261217T080000
 DTEND;TZID=America/New_York:20261217T081500
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:BB-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: BB\nNombre: BlackBerry Limited\nFuente: nasdaq\nEstado
- : confirmado\nEPS estimado: $0.04\nGenerado: 2026-11-30
+ : confirmado\nEPS estimado: $0.04\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:CTAS — resultados (confirmado)
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-DTSTAMP:20261130T162059Z
+SUMMARY:CTAS — resultados (confirmado\, antes de apertura)
+DTSTART;TZID=America/New_York:20261217T080000
+DTEND;TZID=America/New_York:20261217T081500
+DTSTAMP:20261207T163004Z
 UID:CTAS-2026-Q4@trading-calendars
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Ticker: CTAS\nNombre: Cintas Corporation\nFuente: nasdaq\nEsta
- do: confirmado\nEPS estimado: $1.36\nGenerado: 2026-11-30
+ do: confirmado\nEPS estimado: $1.36\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:FDS — resultados (confirmado\, antes de apertura)
 DTSTART;TZID=America/New_York:20261217T080000
 DTEND;TZID=America/New_York:20261217T081500
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:FDS-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: FDS\nNombre: FactSet Research Systems Inc.\nFuente: na
- sdaq\nEstado: confirmado\nEPS estimado: $5.03\nGenerado: 2026-11-30
+ sdaq\nEstado: confirmado\nEPS estimado: $5.03\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:GIS — resultados (confirmado\, antes de apertura)
 DTSTART;TZID=America/New_York:20261217T080000
 DTEND;TZID=America/New_York:20261217T081500
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:GIS-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: GIS\nNombre: General Mills\, Inc.\nFuente: nasdaq\nEst
- ado: confirmado\nEPS estimado: $0.96\nGenerado: 2026-11-30
+ ado: confirmado\nEPS estimado: $0.96\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HEI — resultados (confirmado)
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:HEI-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: HEI\nNombre: Heico Corporation\nFuente: nasdaq\nEstado
- : confirmado\nEPS estimado: $1.62\nGenerado: 2026-11-30
+ : confirmado\nEPS estimado: $1.62\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:KBH — resultados (confirmado)
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:KBH-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: KBH\nNombre: KB Home\nFuente: nasdaq\nEstado: confirma
- do\nEPS estimado: $1.21\nGenerado: 2026-11-30
+ do\nEPS estimado: $1.21\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:KEP — resultados (confirmado)
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:KEP-2026-Q3@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: KEP\nNombre: Korea Electric Power Corporation\nFuente:
-  nasdaq\nEstado: confirmado\nEPS estimado: $1.17\nGenerado: 2026-11-30
+  nasdaq\nEstado: confirmado\nEPS estimado: $1.17\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:KMX — resultados (confirmado\, antes de apertura)
 DTSTART;TZID=America/New_York:20261217T080000
 DTEND;TZID=America/New_York:20261217T081500
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:KMX-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: KMX\nNombre: CarMax Inc\nFuente: nasdaq\nEstado: confi
- rmado\nEPS estimado: $0.43\nGenerado: 2026-11-30
+ rmado\nEPS estimado: $0.41\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:MU — resultados (confirmado\, tras el cierre)
 DTSTART;TZID=America/New_York:20261217T161500
 DTEND;TZID=America/New_York:20261217T163000
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:MU-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: MU\nNombre: Micron Technology\, Inc.\nFuente: nasdaq\n
- Estado: confirmado\nEPS estimado: $37.95\nGenerado: 2026-11-30
+ Estado: confirmado\nEPS estimado: $37.95\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:NKE — resultados (confirmado\, tras el cierre)
 DTSTART;TZID=America/New_York:20261217T161500
 DTEND;TZID=America/New_York:20261217T163000
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:NKE-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: NKE\nNombre: Nike\, Inc.\nFuente: nasdaq\nEstado: conf
- irmado\nEPS estimado: $0.34\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CAG — resultados (confirmado)
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-DTSTAMP:20261130T162059Z
-UID:CAG-2026-Q4@trading-calendars
-SEQUENCE:0
-DESCRIPTION:Ticker: CAG\nNombre: ConAgra Brands\, Inc.\nFuente: nasdaq\nEs
- tado: confirmado\nEPS estimado: $0.34\nGenerado: 2026-11-30
+ irmado\nEPS estimado: $0.34\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CCL — resultados (confirmado)
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:CCL-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: CCL\nNombre: Carnival Corporation Ltd.\nFuente: nasdaq
- \nEstado: confirmado\nEPS estimado: $0.22\nGenerado: 2026-11-30
+ \nEstado: confirmado\nEPS estimado: $0.22\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:DRI — resultados (confirmado\, antes de apertura)
 DTSTART;TZID=America/New_York:20261218T080000
 DTEND;TZID=America/New_York:20261218T081500
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:DRI-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: DRI\nNombre: Darden Restaurants\, Inc.\nFuente: nasdaq
- \nEstado: confirmado\nEPS estimado: $2.28\nGenerado: 2026-11-30
+ \nEstado: confirmado\nEPS estimado: $2.28\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:LW — resultados (confirmado)
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:LW-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: LW\nNombre: Lamb Weston Holdings\, Inc.\nFuente: nasda
- q\nEstado: confirmado\nEPS estimado: $0.87\nGenerado: 2026-11-30
+ q\nEstado: confirmado\nEPS estimado: $0.87\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:PAYX — resultados (confirmado)
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:PAYX-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: PAYX\nNombre: Paychex\, Inc.\nFuente: nasdaq\nEstado: 
- confirmado\nEPS estimado: $1.29\nGenerado: 2026-11-30
+ confirmado\nEPS estimado: $1.29\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AIR — resultados (confirmado)
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:AIR-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: AIR\nNombre: AAR Corp.\nFuente: nasdaq\nEstado: confir
- mado\nEPS estimado: $1.39\nGenerado: 2026-11-30
+ mado\nEPS estimado: $1.39\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:PENG — resultados (confirmado)
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:PENG-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: PENG\nNombre: Penguin Solutions\, Inc.\nFuente: nasdaq
- \nEstado: confirmado\nEPS estimado: $0.88\nGenerado: 2026-11-30
+ \nEstado: confirmado\nEPS estimado: $0.88\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ACI — resultados (confirmado)
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:ACI-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: ACI\nNombre: Albertsons Companies\, Inc.\nFuente: nasd
- aq\nEstado: confirmado\nEPS estimado: $0.61\nGenerado: 2026-11-30
+ aq\nEstado: confirmado\nEPS estimado: $0.61\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:APLD — resultados (confirmado)
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:APLD-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: APLD\nNombre: Applied Digital Corporation\nFuente: nas
- daq\nEstado: confirmado\nEPS estimado: ($0.44)\nGenerado: 2026-11-30
+ daq\nEstado: confirmado\nEPS estimado: ($0.44)\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AZZ — resultados (confirmado)
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:AZZ-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: AZZ\nNombre: AZZ Inc.\nFuente: nasdaq\nEstado: confirm
- ado\nEPS estimado: $1.82\nGenerado: 2026-11-30
+ ado\nEPS estimado: $1.82\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CAG — resultados (confirmado\, antes de apertura)
+DTSTART;TZID=America/New_York:20270106T080000
+DTEND;TZID=America/New_York:20270106T081500
+DTSTAMP:20261207T163004Z
+UID:CAG-2026-Q4@trading-calendars
+SEQUENCE:1
+DESCRIPTION:Ticker: CAG\nNombre: ConAgra Brands\, Inc.\nFuente: nasdaq\nEs
+ tado: confirmado\nEPS estimado: $0.34\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CALM — resultados (confirmado)
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:CALM-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: CALM\nNombre: Cal-Maine Foods\, Inc.\nFuente: nasdaq\n
- Estado: confirmado\nGenerado: 2026-11-30
+ Estado: confirmado\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:JEF — resultados (confirmado)
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:JEF-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: JEF\nNombre: Jefferies Financial Group Inc.\nFuente: n
- asdaq\nEstado: confirmado\nEPS estimado: $0.79\nGenerado: 2026-11-30
+ asdaq\nEstado: confirmado\nEPS estimado: $0.79\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:MSM — resultados (confirmado)
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:MSM-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: MSM\nNombre: MSC Industrial Direct Company\, Inc.\nFue
- nte: nasdaq\nEstado: confirmado\nEPS estimado: $1.28\nGenerado: 2026-11-30
+ nte: nasdaq\nEstado: confirmado\nEPS estimado: $1.28\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:PSMT — resultados (confirmado)
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-DTSTAMP:20261130T162059Z
+SUMMARY:PSMT — resultados (confirmado\, tras el cierre)
+DTSTART;TZID=America/New_York:20270106T161500
+DTEND;TZID=America/New_York:20270106T163000
+DTSTAMP:20261207T163004Z
 UID:PSMT-2026-Q4@trading-calendars
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Ticker: PSMT\nNombre: PriceSmart\, Inc.\nFuente: nasdaq\nEstad
- o: confirmado\nGenerado: 2026-11-30
+ o: confirmado\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:RGC — resultados (confirmado)
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:RGC-2026-Q3@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: RGC\nNombre: Regencell Bioscience Holdings Limited\nFu
- ente: nasdaq\nEstado: confirmado\nGenerado: 2026-11-30
+ ente: nasdaq\nEstado: confirmado\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:STZ — resultados (confirmado)
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:STZ-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: STZ\nNombre: Constellation Brands Inc\nFuente: nasdaq\
- nEstado: confirmado\nEPS estimado: $2.74\nGenerado: 2026-11-30
+ nEstado: confirmado\nEPS estimado: $2.74\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:UNF — resultados (confirmado)
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:UNF-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: UNF\nNombre: Unifirst Corporation\nFuente: nasdaq\nEst
- ado: confirmado\nEPS estimado: $2.28\nGenerado: 2026-11-30
+ ado: confirmado\nEPS estimado: $2.28\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AYI — resultados (confirmado\, antes de apertura)
+DTSTART;TZID=America/New_York:20270107T080000
+DTEND;TZID=America/New_York:20270107T081500
+DTSTAMP:20261207T163004Z
+UID:AYI-2026-Q4@trading-calendars
+SEQUENCE:1
+DESCRIPTION:Ticker: AYI\nNombre: Acuity Inc.\nFuente: nasdaq\nEstado: conf
+ irmado\nEPS estimado: $4.75\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BMNR — resultados (confirmado)
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:BMNR-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: BMNR\nNombre: BitMine Immersion Technologies\, Inc.\nF
  uente: nasdaq\nEstado: confirmado\nEPS estimado: ($3.92)\nGenerado: 2026-1
- 1-30
+ 2-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BNY — resultados (confirmado)
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:BNY-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: BNY\nNombre: The Bank Of New York Mellon Corporation\n
- Fuente: nasdaq\nEstado: confirmado\nEPS estimado: $2.37\nGenerado: 2026-11
- -30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CNXC — resultados (confirmado)
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
-DTSTAMP:20261130T162059Z
-UID:CNXC-2026-Q4@trading-calendars
-SEQUENCE:0
-DESCRIPTION:Ticker: CNXC\nNombre: Concentrix Corporation\nFuente: nasdaq\n
- Estado: confirmado\nEPS estimado: $2.57\nGenerado: 2026-11-30
+ Fuente: nasdaq\nEstado: confirmado\nEPS estimado: $2.37\nGenerado: 2026-12
+ -07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:DAL — resultados (confirmado)
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:DAL-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: DAL\nNombre: Delta Air Lines\, Inc.\nFuente: nasdaq\nE
- stado: confirmado\nEPS estimado: $1.42\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:JPM — resultados (confirmado)
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
-DTSTAMP:20261130T162059Z
-UID:JPM-2026-Q4@trading-calendars
-SEQUENCE:1
-DESCRIPTION:Ticker: JPM\nNombre: J P Morgan Chase & Co\nFuente: nasdaq\nEs
- tado: confirmado\nEPS estimado: $5.94\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:UNH — resultados (ESTIMADO)
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
-DTSTAMP:20261130T162059Z
-UID:UNH-2026-Q4@trading-calendars
-SEQUENCE:0
-DESCRIPTION:Ticker: UNH\nNombre: UNITEDHEALTH GROUP INC\nFuente: alphavant
- age\nEstado: estimado\nEPS estimado: 2.28\nGenerado: 2026-11-30
+ stado: confirmado\nEPS estimado: $1.42\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:C — resultados (confirmado)
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:C-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: C\nNombre: Citigroup Inc.\nFuente: nasdaq\nEstado: con
- firmado\nEPS estimado: $2.39\nGenerado: 2026-11-30
+ firmado\nEPS estimado: $2.39\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:FUL — resultados (confirmado)
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:FUL-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: FUL\nNombre: H. B. Fuller Company\nFuente: nasdaq\nEst
- ado: confirmado\nEPS estimado: $1.38\nGenerado: 2026-11-30
+ ado: confirmado\nEPS estimado: $1.38\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HOMB — resultados (confirmado)
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:HOMB-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: HOMB\nNombre: Home BancShares\, Inc.\nFuente: nasdaq\n
- Estado: confirmado\nEPS estimado: $0.65\nGenerado: 2026-11-30
+ Estado: confirmado\nEPS estimado: $0.65\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:INFY — resultados (confirmado)
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:INFY-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: INFY\nNombre: Infosys Limited\nFuente: nasdaq\nEstado:
-  confirmado\nEPS estimado: $0.20\nGenerado: 2026-11-30
+  confirmado\nEPS estimado: $0.20\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:UCB — resultados (confirmado)
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:UCB-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: UCB\nNombre: United Community Banks\, Inc.\nFuente: na
- sdaq\nEstado: confirmado\nEPS estimado: $0.82\nGenerado: 2026-11-30
+ sdaq\nEstado: confirmado\nEPS estimado: $0.82\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:WFC — resultados (confirmado)
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:WFC-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: WFC\nNombre: Wells Fargo & Company\nFuente: nasdaq\nEs
- tado: confirmado\nEPS estimado: $1.88\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AYI — resultados (confirmado)
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
-DTSTAMP:20261130T162059Z
-UID:AYI-2026-Q4@trading-calendars
-SEQUENCE:0
-DESCRIPTION:Ticker: AYI\nNombre: Acuity Inc.\nFuente: nasdaq\nEstado: conf
- irmado\nEPS estimado: $4.79\nGenerado: 2026-11-30
+ tado: confirmado\nEPS estimado: $1.88\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CMC — resultados (confirmado)
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:CMC-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: CMC\nNombre: Commercial Metals Company\nFuente: nasdaq
- \nEstado: confirmado\nEPS estimado: $1.66\nGenerado: 2026-11-30
+ \nEstado: confirmado\nEPS estimado: $1.68\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:JPM — resultados (confirmado\, antes de apertura)
+DTSTART;TZID=America/New_York:20270114T080000
+DTEND;TZID=America/New_York:20270114T081500
+DTSTAMP:20261207T163004Z
+UID:JPM-2026-Q4@trading-calendars
+SEQUENCE:2
+DESCRIPTION:Ticker: JPM\nNombre: J P Morgan Chase & Co\nFuente: nasdaq\nEs
+ tado: confirmado\nEPS estimado: $5.94\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:NEOG — resultados (confirmado)
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:NEOG-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: NEOG\nNombre: Neogen Corporation\nFuente: nasdaq\nEsta
- do: confirmado\nEPS estimado: $0.05\nGenerado: 2026-11-30
+ do: confirmado\nEPS estimado: $0.05\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:RPM — resultados (confirmado)
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:RPM-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: RPM\nNombre: RPM International Inc.\nFuente: nasdaq\nE
- stado: confirmado\nEPS estimado: $1.26\nGenerado: 2026-11-30
+ stado: confirmado\nEPS estimado: $1.26\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SNX — resultados (confirmado)
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:SNX-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: SNX\nNombre: TD SYNNEX Corporation\nFuente: nasdaq\nEs
- tado: confirmado\nEPS estimado: $5.64\nGenerado: 2026-11-30
+ tado: confirmado\nEPS estimado: $5.64\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:WDFC — resultados (confirmado)
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:WDFC-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: WDFC\nNombre: WD-40 Company\nFuente: nasdaq\nEstado: c
- onfirmado\nEPS estimado: $1.33\nGenerado: 2026-11-30
+ onfirmado\nEPS estimado: $1.33\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BAC — resultados (confirmado\, antes de apertura)
 DTSTART;TZID=America/New_York:20270115T080000
 DTEND;TZID=America/New_York:20270115T081500
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:BAC-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: BAC\nNombre: Bank of America Corporation\nFuente: nasd
- aq\nEstado: confirmado\nEPS estimado: $1.13\nGenerado: 2026-11-30
+ aq\nEstado: confirmado\nEPS estimado: $1.13\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BOKF — resultados (confirmado)
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:BOKF-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: BOKF\nNombre: BOK Financial Corporation\nFuente: nasda
- q\nEstado: confirmado\nEPS estimado: $2.56\nGenerado: 2026-11-30
+ q\nEstado: confirmado\nEPS estimado: $2.57\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HDB — resultados (confirmado)
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:HDB-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: HDB\nNombre: HDFC Bank Limited\nFuente: nasdaq\nEstado
- : confirmado\nEPS estimado: $0.41\nGenerado: 2026-11-30
+ : confirmado\nEPS estimado: $0.41\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:IBN — resultados (confirmado)
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:IBN-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: IBN\nNombre: ICICI Bank Limited\nFuente: nasdaq\nEstad
- o: confirmado\nEPS estimado: $0.43\nGenerado: 2026-11-30
+ o: confirmado\nEPS estimado: $0.43\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:MTB — resultados (confirmado)
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:MTB-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: MTB\nNombre: M&T Bank Corporation\nFuente: nasdaq\nEst
- ado: confirmado\nEPS estimado: $5\nGenerado: 2026-11-30
+ ado: confirmado\nEPS estimado: $5\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:PNC — resultados (confirmado)
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-DTSTAMP:20261130T162059Z
+SUMMARY:PNC — resultados (confirmado\, antes de apertura)
+DTSTART;TZID=America/New_York:20270115T080000
+DTEND;TZID=America/New_York:20270115T081500
+DTSTAMP:20261207T163004Z
 UID:PNC-2026-Q4@trading-calendars
-SEQUENCE:0
+SEQUENCE:1
 DESCRIPTION:Ticker: PNC\nNombre: PNC Financial Services Group\, Inc. (The)
  \nFuente: nasdaq\nEstado: confirmado\nEPS estimado: $5.09\nGenerado: 2026-
- 11-30
+ 12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:RF — resultados (confirmado)
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:RF-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: RF\nNombre: Regions Financial Corporation\nFuente: nas
- daq\nEstado: confirmado\nEPS estimado: $0.70\nGenerado: 2026-11-30
+ daq\nEstado: confirmado\nEPS estimado: $0.70\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:STT — resultados (confirmado)
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:STT-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: STT\nNombre: State Street Corporation\nFuente: nasdaq\
- nEstado: confirmado\nEPS estimado: $3.66\nGenerado: 2026-11-30
+ nEstado: confirmado\nEPS estimado: $3.66\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:USB — resultados (confirmado\, antes de apertura)
 DTSTART;TZID=America/New_York:20270115T080000
 DTEND;TZID=America/New_York:20270115T081500
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:USB-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: USB\nNombre: U.S. Bancorp\nFuente: nasdaq\nEstado: con
- firmado\nEPS estimado: $1.43\nGenerado: 2026-11-30
+ firmado\nEPS estimado: $1.43\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:WIT — resultados (confirmado)
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:WIT-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: WIT\nNombre: Wipro Limited\nFuente: nasdaq\nEstado: co
- nfirmado\nEPS estimado: $0.04\nGenerado: 2026-11-30
+ nfirmado\nEPS estimado: $0.04\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:DHI — resultados (confirmado)
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:DHI-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: DHI\nNombre: D.R. Horton\, Inc.\nFuente: nasdaq\nEstad
- o: confirmado\nEPS estimado: $1.37\nGenerado: 2026-11-30
+ o: confirmado\nEPS estimado: $1.33\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:FAST — resultados (confirmado)
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:FAST-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: FAST\nNombre: Fastenal Company\nFuente: nasdaq\nEstado
- : confirmado\nEPS estimado: $0.31\nGenerado: 2026-11-30
+ : confirmado\nEPS estimado: $0.31\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:FITB — resultados (confirmado)
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:FITB-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: FITB\nNombre: Fifth Third Bancorp\nFuente: nasdaq\nEst
- ado: confirmado\nEPS estimado: $1.20\nGenerado: 2026-11-30
+ ado: confirmado\nEPS estimado: $1.20\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:FNB — resultados (confirmado)
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:FNB-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: FNB\nNombre: F.N.B. Corporation\nFuente: nasdaq\nEstad
- o: confirmado\nEPS estimado: $0.47\nGenerado: 2026-11-30
+ o: confirmado\nEPS estimado: $0.47\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HWC — resultados (confirmado)
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:HWC-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: HWC\nNombre: Hancock Whitney Corporation\nFuente: nasd
- aq\nEstado: confirmado\nEPS estimado: $1.70\nGenerado: 2026-11-30
+ aq\nEstado: confirmado\nEPS estimado: $1.70\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:IBKR — resultados (confirmado)
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:IBKR-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: IBKR\nNombre: Interactive Brokers Group\, Inc.\nFuente
- : nasdaq\nEstado: confirmado\nEPS estimado: $0.72\nGenerado: 2026-11-30
+ : nasdaq\nEstado: confirmado\nEPS estimado: $0.72\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:KEY — resultados (confirmado)
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:KEY-2026-Q4@trading-calendars
 SEQUENCE:1
 DESCRIPTION:Ticker: KEY\nNombre: KeyCorp\nFuente: nasdaq\nEstado: confirma
- do\nEPS estimado: $0.50\nGenerado: 2026-11-30
+ do\nEPS estimado: $0.50\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:MMM — resultados (confirmado)
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:MMM-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: MMM\nNombre: 3M Company\nFuente: nasdaq\nEstado: confi
- rmado\nEPS estimado: $2.05\nGenerado: 2026-11-30
+ rmado\nEPS estimado: $2.05\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:NFLX — resultados (confirmado)
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:NFLX-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: NFLX\nNombre: Netflix\, Inc.\nFuente: nasdaq\nEstado: 
- confirmado\nEPS estimado: $0.67\nGenerado: 2026-11-30
+ confirmado\nEPS estimado: $0.67\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:NIC — resultados (confirmado)
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:NIC-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: NIC\nNombre: Nicolet Bankshares Inc.\nFuente: nasdaq\n
- Estado: confirmado\nEPS estimado: $3.25\nGenerado: 2026-11-30
+ Estado: confirmado\nEPS estimado: $3.25\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OZK — resultados (confirmado)
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:OZK-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: OZK\nNombre: Bank OZK\nFuente: nasdaq\nEstado: confirm
- ado\nEPS estimado: $1.50\nGenerado: 2026-11-30
+ ado\nEPS estimado: $1.50\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SFBS — resultados (confirmado)
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:SFBS-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: SFBS\nNombre: ServisFirst Bancshares\, Inc.\nFuente: n
- asdaq\nEstado: confirmado\nEPS estimado: $0.83\nGenerado: 2026-11-30
+ asdaq\nEstado: confirmado\nEPS estimado: $0.83\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SFNC — resultados (confirmado)
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:SFNC-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: SFNC\nNombre: Simmons First National Corporation\nFuen
- te: nasdaq\nEstado: confirmado\nEPS estimado: $0.56\nGenerado: 2026-11-30
+ te: nasdaq\nEstado: confirmado\nEPS estimado: $0.56\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SPCX — resultados (confirmado)
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:SPCX-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: SPCX\nNombre: Space Exploration Technologies Corp.\nFu
- ente: nasdaq\nEstado: confirmado\nEPS estimado: $0.31\nGenerado: 2026-11-3
- 0
+ ente: nasdaq\nEstado: confirmado\nEPS estimado: $0.31\nGenerado: 2026-12-0
+ 7
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:UAL — resultados (confirmado)
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:UAL-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: UAL\nNombre: United Airlines Holdings\, Inc.\nFuente: 
- nasdaq\nEstado: confirmado\nEPS estimado: $1.22\nGenerado: 2026-11-30
+ nasdaq\nEstado: confirmado\nEPS estimado: $1.32\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:WTFC — resultados (confirmado)
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:WTFC-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: WTFC\nNombre: Wintrust Financial Corporation\nFuente: 
- nasdaq\nEstado: confirmado\nEPS estimado: $3.42\nGenerado: 2026-11-30
+ nasdaq\nEstado: confirmado\nEPS estimado: $3.42\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ZION — resultados (confirmado)
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:ZION-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: ZION\nNombre: Zions Bancorporation N.A.\nFuente: nasda
- q\nEstado: confirmado\nEPS estimado: $1.70\nGenerado: 2026-11-30
+ q\nEstado: confirmado\nEPS estimado: $1.70\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ALLY — resultados (confirmado)
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:ALLY-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: ALLY\nNombre: Ally Financial Inc.\nFuente: nasdaq\nEst
- ado: confirmado\nEPS estimado: $1.37\nGenerado: 2026-11-30
+ ado: confirmado\nEPS estimado: $1.37\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BANC — resultados (confirmado)
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:BANC-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: BANC\nNombre: Banc of California\, Inc.\nFuente: nasda
- q\nEstado: confirmado\nEPS estimado: $0.48\nGenerado: 2026-11-30
+ q\nEstado: confirmado\nEPS estimado: $0.48\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BANR — resultados (confirmado)
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:BANR-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: BANR\nNombre: Banner Corporation\nFuente: nasdaq\nEsta
- do: confirmado\nEPS estimado: $1.57\nGenerado: 2026-11-30
+ do: confirmado\nEPS estimado: $1.57\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BKU — resultados (confirmado)
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:BKU-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: BKU\nNombre: BankUnited\, Inc.\nFuente: nasdaq\nEstado
- : confirmado\nEPS estimado: $1.04\nGenerado: 2026-11-30
+ : confirmado\nEPS estimado: $1.04\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CACI — resultados (confirmado)
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:CACI-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: CACI\nNombre: CACI International\, Inc.\nFuente: nasda
- q\nEstado: confirmado\nEPS estimado: $7.15\nGenerado: 2026-11-30
+ q\nEstado: confirmado\nEPS estimado: $7.15\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CFG — resultados (confirmado)
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:CFG-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: CFG\nNombre: Citizens Financial Group\, Inc.\nFuente: 
- nasdaq\nEstado: confirmado\nEPS estimado: $1.48\nGenerado: 2026-11-30
+ nasdaq\nEstado: confirmado\nEPS estimado: $1.48\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CVBF — resultados (confirmado)
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:CVBF-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: CVBF\nNombre: CVB Financial Corporation\nFuente: nasda
- q\nEstado: confirmado\nEPS estimado: $0.47\nGenerado: 2026-11-30
+ q\nEstado: confirmado\nEPS estimado: $0.47\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:FBK — resultados (confirmado)
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:FBK-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: FBK\nNombre: FB Financial Corporation\nFuente: nasdaq\
- nEstado: confirmado\nEPS estimado: $1.16\nGenerado: 2026-11-30
+ nEstado: confirmado\nEPS estimado: $1.16\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:FBNC — resultados (confirmado)
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:FBNC-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: FBNC\nNombre: First Bancorp\nFuente: nasdaq\nEstado: c
- onfirmado\nEPS estimado: $1.19\nGenerado: 2026-11-30
+ onfirmado\nEPS estimado: $1.19\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:FULT — resultados (confirmado)
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:FULT-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: FULT\nNombre: Fulton Financial Corporation\nFuente: na
- sdaq\nEstado: confirmado\nEPS estimado: $0.59\nGenerado: 2026-11-30
+ sdaq\nEstado: confirmado\nEPS estimado: $0.59\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HAL — resultados (confirmado)
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:HAL-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: HAL\nNombre: Halliburton Company\nFuente: nasdaq\nEsta
- do: confirmado\nEPS estimado: $0.63\nGenerado: 2026-11-30
+ do: confirmado\nEPS estimado: $0.63\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:JNJ — resultados (confirmado)
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:JNJ-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: JNJ\nNombre: Johnson & Johnson\nFuente: nasdaq\nEstado
- : confirmado\nEPS estimado: $2.91\nGenerado: 2026-11-30
+ : confirmado\nEPS estimado: $2.91\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:KMI — resultados (confirmado)
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:KMI-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: KMI\nNombre: Kinder Morgan\, Inc.\nFuente: nasdaq\nEst
- ado: confirmado\nEPS estimado: $0.37\nGenerado: 2026-11-30
+ ado: confirmado\nEPS estimado: $0.37\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:KNX — resultados (confirmado)
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:KNX-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: KNX\nNombre: Knight Transportation\, Inc.\nFuente: nas
- daq\nEstado: confirmado\nEPS estimado: $0.82\nGenerado: 2026-11-30
+ daq\nEstado: confirmado\nEPS estimado: $0.82\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:MMYT — resultados (confirmado)
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:MMYT-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: MMYT\nNombre: MakeMyTrip Limited\nFuente: nasdaq\nEsta
- do: confirmado\nEPS estimado: $0.51\nGenerado: 2026-11-30
+ do: confirmado\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ONB — resultados (confirmado)
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:ONB-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: ONB\nNombre: Old National Bancorp\nFuente: nasdaq\nEst
- ado: confirmado\nEPS estimado: $0.66\nGenerado: 2026-11-30
+ ado: confirmado\nEPS estimado: $0.66\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:PLD — resultados (confirmado)
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:PLD-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: PLD\nNombre: Prologis\, Inc.\nFuente: nasdaq\nEstado: 
- confirmado\nEPS estimado: $1.55\nGenerado: 2026-11-30
+ confirmado\nEPS estimado: $1.55\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:PNFP — resultados (confirmado)
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:PNFP-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: PNFP\nNombre: Pinnacle Financial Partners\, Inc.\nFuen
- te: nasdaq\nEstado: confirmado\nEPS estimado: $2.71\nGenerado: 2026-11-30
+ te: nasdaq\nEstado: confirmado\nEPS estimado: $2.71\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:RDY — resultados (confirmado)
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:RDY-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: RDY\nNombre: Dr. Reddy's Laboratories Ltd\nFuente: nas
- daq\nEstado: confirmado\nEPS estimado: $0.15\nGenerado: 2026-11-30
+ daq\nEstado: confirmado\nEPS estimado: $0.15\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:RLI — resultados (confirmado)
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:RLI-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: RLI\nNombre: RLI Corp.\nFuente: nasdaq\nEstado: confir
- mado\nEPS estimado: $0.70\nGenerado: 2026-11-30
+ mado\nEPS estimado: $0.70\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SCHW — resultados (confirmado)
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:SCHW-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: SCHW\nNombre: The Charles Schwab Corporation\nFuente: 
- nasdaq\nEstado: confirmado\nEPS estimado: $1.72\nGenerado: 2026-11-30
+ nasdaq\nEstado: confirmado\nEPS estimado: $1.72\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:TDY — resultados (confirmado)
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:TDY-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: TDY\nNombre: Teledyne Technologies Incorporated\nFuent
- e: nasdaq\nEstado: confirmado\nEPS estimado: $6.76\nGenerado: 2026-11-30
+ e: nasdaq\nEstado: confirmado\nEPS estimado: $6.76\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:TEL — resultados (confirmado)
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:TEL-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: TEL\nNombre: TE Connectivity plc\nFuente: nasdaq\nEsta
- do: confirmado\nEPS estimado: $3.30\nGenerado: 2026-11-30
+ do: confirmado\nEPS estimado: $3.30\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:TFC — resultados (confirmado)
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:TFC-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: TFC\nNombre: Truist Financial Corporation\nFuente: nas
- daq\nEstado: confirmado\nEPS estimado: $1.22\nGenerado: 2026-11-30
+ daq\nEstado: confirmado\nEPS estimado: $1.22\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:TRV — resultados (confirmado)
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:TRV-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: TRV\nNombre: The Travelers Companies\, Inc.\nFuente: n
- asdaq\nEstado: confirmado\nEPS estimado: $9.73\nGenerado: 2026-11-30
+ asdaq\nEstado: confirmado\nEPS estimado: $9.73\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BLK — resultados (confirmado)
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:BLK-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: BLK\nNombre: BlackRock\, Inc.\nFuente: nasdaq\nEstado:
-  confirmado\nEPS estimado: $15.53\nGenerado: 2026-11-30
+  confirmado\nEPS estimado: $15.53\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:FHN — resultados (confirmado)
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:FHN-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: FHN\nNombre: First Horizon Corporation\nFuente: nasdaq
- \nEstado: confirmado\nEPS estimado: $0.54\nGenerado: 2026-11-30
+ \nEstado: confirmado\nEPS estimado: $0.54\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:GS — resultados (confirmado)
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:GS-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: GS\nNombre: The Goldman Sachs Group\, Inc.\nFuente: na
- sdaq\nEstado: confirmado\nEPS estimado: $15.55\nGenerado: 2026-11-30
+ sdaq\nEstado: confirmado\nEPS estimado: $15.53\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:JBHT — resultados (confirmado)
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:JBHT-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: JBHT\nNombre: J.B. Hunt Transport Services\, Inc.\nFue
- nte: nasdaq\nEstado: confirmado\nEPS estimado: $2.03\nGenerado: 2026-11-30
+ nte: nasdaq\nEstado: confirmado\nEPS estimado: $2.03\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:MS — resultados (confirmado)
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:MS-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: MS\nNombre: Morgan Stanley\nFuente: nasdaq\nEstado: co
- nfirmado\nEPS estimado: $2.93\nGenerado: 2026-11-30
+ nfirmado\nEPS estimado: $2.92\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:TSM — resultados (confirmado)
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:TSM-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: TSM\nNombre: Taiwan Semiconductor Manufacturing Compan
  y Ltd.\nFuente: nasdaq\nEstado: confirmado\nEPS estimado: $5.17\nGenerado:
-  2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:WAFD — resultados (confirmado)
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
-DTSTAMP:20261130T162059Z
-UID:WAFD-2026-Q4@trading-calendars
-SEQUENCE:0
-DESCRIPTION:Ticker: WAFD\nNombre: WaFd\, Inc.\nFuente: nasdaq\nEstado: con
- firmado\nEPS estimado: $0.79\nGenerado: 2026-11-30
+  2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BAH — resultados (confirmado)
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:BAH-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: BAH\nNombre: Booz Allen Hamilton Holding Corporation\n
- Fuente: nasdaq\nEstado: confirmado\nEPS estimado: $1.47\nGenerado: 2026-11
- -30
+ Fuente: nasdaq\nEstado: confirmado\nEPS estimado: $1.47\nGenerado: 2026-12
+ -07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ERIC — resultados (confirmado)
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:ERIC-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: ERIC\nNombre: Ericsson\nFuente: nasdaq\nEstado: confir
- mado\nEPS estimado: $0.23\nGenerado: 2026-11-30
+ mado\nEPS estimado: $0.23\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:FCNCA — resultados (confirmado)
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:FCNCA-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: FCNCA\nNombre: First Citizens BancShares\, Inc.\nFuent
- e: nasdaq\nEstado: confirmado\nEPS estimado: $51.34\nGenerado: 2026-11-30
+ e: nasdaq\nEstado: confirmado\nEPS estimado: $51.08\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SLB — resultados (confirmado)
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:SLB-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: SLB\nNombre: SLB Limited\nFuente: nasdaq\nEstado: conf
- irmado\nEPS estimado: $0.73\nGenerado: 2026-11-30
+ irmado\nEPS estimado: $0.73\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:WY — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:WY-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: WY\nNombre: WEYERHAEUSER COMPANY\nFuente: alphavantage
- \nEstado: estimado\nEPS estimado: 0.0058\nGenerado: 2026-11-30
+ \nEstado: estimado\nEPS estimado: 0.0058\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AGNC — resultados (confirmado)
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20261207T163004Z
+UID:AGNC-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: AGNC\nNombre: AGNC Investment Corp.\nFuente: nasdaq\nE
+ stado: confirmado\nEPS estimado: $0.37\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AGYS — resultados (confirmado)
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20261207T163004Z
+UID:AGYS-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: AGYS\nNombre: Agilysys\, Inc.\nFuente: nasdaq\nEstado:
+  confirmado\nEPS estimado: $0.39\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ARE — resultados (confirmado)
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20261207T163004Z
+UID:ARE-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: ARE\nNombre: Alexandria Real Estate Equities\, Inc.\nF
+ uente: nasdaq\nEstado: confirmado\nEPS estimado: $1.40\nGenerado: 2026-12-
+ 07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BKR — resultados (confirmado)
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20261207T163004Z
+UID:BKR-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: BKR\nNombre: Baker Hughes Company\nFuente: nasdaq\nEst
+ ado: confirmado\nEPS estimado: $0.65\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BOH — resultados (confirmado)
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20261207T163004Z
+UID:BOH-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: BOH\nNombre: Bank of Hawaii Corporation\nFuente: nasda
+ q\nEstado: confirmado\nEPS estimado: $1.58\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BRO — resultados (confirmado)
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20261207T163004Z
+UID:BRO-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: BRO\nNombre: Brown & Brown\, Inc.\nFuente: nasdaq\nEst
+ ado: confirmado\nEPS estimado: $0.92\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CR — resultados (confirmado)
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20261207T163004Z
+UID:CR-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: CR\nNombre: Crane Company\nFuente: nasdaq\nEstado: con
+ firmado\nEPS estimado: $1.85\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:DX — resultados (confirmado)
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20261207T163004Z
+UID:DX-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: DX\nNombre: Dynex Capital\, Inc.\nFuente: nasdaq\nEsta
+ do: confirmado\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:EFSC — resultados (confirmado)
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20261207T163004Z
+UID:EFSC-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: EFSC\nNombre: Enterprise Financial Services Corporatio
+ n\nFuente: nasdaq\nEstado: confirmado\nEPS estimado: $1.48\nGenerado: 2026
+ -12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FRME — resultados (confirmado)
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20261207T163004Z
+UID:FRME-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: FRME\nNombre: First Merchants Corporation\nFuente: nas
+ daq\nEstado: confirmado\nEPS estimado: $1\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:GGG — resultados (confirmado)
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20261207T163004Z
+UID:GGG-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: GGG\nNombre: Graco Inc.\nFuente: nasdaq\nEstado: confi
+ rmado\nEPS estimado: $0.80\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NBTB — resultados (confirmado)
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20261207T163004Z
+UID:NBTB-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: NBTB\nNombre: NBT Bancorp Inc.\nFuente: nasdaq\nEstado
+ : confirmado\nEPS estimado: $1.09\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NUE — resultados (confirmado)
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20261207T163004Z
+UID:NUE-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: NUE\nNombre: Nucor Corporation\nFuente: nasdaq\nEstado
+ : confirmado\nEPS estimado: $5.60\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NWBI — resultados (confirmado)
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20261207T163004Z
+UID:NWBI-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: NWBI\nNombre: Northwest Bancshares\, Inc.\nFuente: nas
+ daq\nEstado: confirmado\nEPS estimado: $0.36\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PRK — resultados (confirmado)
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20261207T163004Z
+UID:PRK-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: PRK\nNombre: Park National Corporation\nFuente: nasdaq
+ \nEstado: confirmado\nEPS estimado: $3.35\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:RYAAY — resultados (confirmado)
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20261207T163004Z
+UID:RYAAY-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: RYAAY\nNombre: Ryanair Holdings plc\nFuente: nasdaq\nE
+ stado: confirmado\nEPS estimado: ($0.06)\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SANM — resultados (confirmado)
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20261207T163004Z
+UID:SANM-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: SANM\nNombre: Sanmina Corporation\nFuente: nasdaq\nEst
+ ado: confirmado\nEPS estimado: $2.54\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:STLD — resultados (confirmado)
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20261207T163004Z
+UID:STLD-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: STLD\nNombre: Steel Dynamics\, Inc.\nFuente: nasdaq\nE
+ stado: confirmado\nEPS estimado: $6.02\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:WAL — resultados (confirmado)
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20261207T163004Z
+UID:WAL-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: WAL\nNombre: Western Alliance Bancorporation\nFuente: 
+ nasdaq\nEstado: confirmado\nEPS estimado: $2.47\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:WRB — resultados (confirmado)
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20261207T163004Z
+UID:WRB-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: WRB\nNombre: W.R. Berkley Corporation\nFuente: nasdaq\
+ nEstado: confirmado\nEPS estimado: $1.20\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:WSFS — resultados (confirmado)
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20261207T163004Z
+UID:WSFS-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: WSFS\nNombre: WSFS Financial Corporation\nFuente: nasd
+ aq\nEstado: confirmado\nEPS estimado: $1.75\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AAL — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:AAL-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: AAL\nNombre: American Airlines Group\, Inc.\nFuente: n
+ asdaq\nEstado: confirmado\nEPS estimado: ($0.74)\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AIT — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:AIT-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: AIT\nNombre: Applied Industrial Technologies\, Inc.\nF
+ uente: nasdaq\nEstado: confirmado\nEPS estimado: $2.80\nGenerado: 2026-12-
+ 07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BA — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:BA-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: BA\nNombre: Boeing Company (The)\nFuente: nasdaq\nEsta
+ do: confirmado\nEPS estimado: ($0.47)\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BPOP — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:BPOP-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: BPOP\nNombre: Popular\, Inc.\nFuente: nasdaq\nEstado: 
+ confirmado\nEPS estimado: $3.83\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BUSE — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:BUSE-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: BUSE\nNombre: First Busey Corporation\nFuente: nasdaq\
+ nEstado: confirmado\nEPS estimado: $0.67\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BXP — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:BXP-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: BXP\nNombre: BXP\, Inc.\nFuente: nasdaq\nEstado: confi
+ rmado\nEPS estimado: $1.81\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CBC — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:CBC-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: CBC\nNombre: Central Bancompany\, Inc.\nFuente: nasdaq
+ \nEstado: confirmado\nEPS estimado: $0.49\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CBU — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:CBU-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: CBU\nNombre: Community Financial System\, Inc.\nFuente
+ : nasdaq\nEstado: confirmado\nEPS estimado: $1.20\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CVLT — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:CVLT-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: CVLT\nNombre: Commvault Systems\, Inc.\nFuente: nasdaq
+ \nEstado: confirmado\nEPS estimado: $0.75\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ENVA — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:ENVA-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: ENVA\nNombre: Enova International\, Inc.\nFuente: nasd
+ aq\nEstado: confirmado\nEPS estimado: $4.47\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FBP — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:FBP-2026-Q4@trading-calendars
+SEQUENCE:1
+DESCRIPTION:Ticker: FBP\nNombre: First BanCorp.\nFuente: nasdaq\nEstado: c
+ onfirmado\nEPS estimado: $0.59\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FFIV — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:FFIV-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: FFIV\nNombre: F5\, Inc.\nFuente: nasdaq\nEstado: confi
+ rmado\nEPS estimado: $3.36\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:GM — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:GM-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: GM\nNombre: General Motors Company\nFuente: nasdaq\nEs
+ tado: confirmado\nEPS estimado: $2.48\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HCA — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:HCA-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: HCA\nNombre: HCA Healthcare\, Inc.\nFuente: nasdaq\nEs
+ tado: confirmado\nEPS estimado: $8.16\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:INIO — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:INIO-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: INIO\nNombre: INNIO N.V.\nFuente: nasdaq\nEstado: conf
+ irmado\nEPS estimado: $0.17\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:IVZ — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:IVZ-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: IVZ\nNombre: Invesco Plc\nFuente: nasdaq\nEstado: conf
+ irmado\nEPS estimado: $0.79\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:KMB — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:KMB-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: KMB\nNombre: Kimberly-Clark Corporation\nFuente: nasda
+ q\nEstado: confirmado\nEPS estimado: $1.66\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LOGI — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:LOGI-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: LOGI\nNombre: Logitech International S.A.\nFuente: nas
+ daq\nEstado: confirmado\nEPS estimado: $1.46\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LRN — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:LRN-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: LRN\nNombre: Stride\, Inc.\nFuente: nasdaq\nEstado: co
+ nfirmado\nEPS estimado: $2.46\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MANH — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:MANH-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: MANH\nNombre: Manhattan Associates\, Inc.\nFuente: nas
+ daq\nEstado: confirmado\nEPS estimado: $0.91\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NEE — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:NEE-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: NEE\nNombre: NextEra Energy\, Inc.\nFuente: nasdaq\nEs
+ tado: confirmado\nEPS estimado: $0.59\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NOC — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:NOC-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: NOC\nNombre: Northrop Grumman Corporation\nFuente: nas
+ daq\nEstado: confirmado\nEPS estimado: $7.97\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NXT — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:NXT-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: NXT\nNombre: Nextpower Inc.\nFuente: nasdaq\nEstado: c
+ onfirmado\nEPS estimado: $0.78\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PCAR — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:PCAR-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: PCAR\nNombre: PACCAR Inc.\nFuente: nasdaq\nEstado: con
+ firmado\nEPS estimado: $1.70\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PFS — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:PFS-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: PFS\nNombre: Provident Financial Services\, Inc\nFuent
+ e: nasdaq\nEstado: confirmado\nEPS estimado: $0.62\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PII — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:PII-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: PII\nNombre: Polaris Inc.\nFuente: nasdaq\nEstado: con
+ firmado\nEPS estimado: $0.44\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PKG — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:PKG-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: PKG\nNombre: Packaging Corporation of America\nFuente:
+  nasdaq\nEstado: confirmado\nEPS estimado: $2.80\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PPG — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:PPG-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: PPG\nNombre: PPG Industries\, Inc.\nFuente: nasdaq\nEs
+ tado: confirmado\nEPS estimado: $1.69\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:RNST — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:RNST-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: RNST\nNombre: Renasant Corporation\nFuente: nasdaq\nEs
+ tado: confirmado\nEPS estimado: $0.94\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ROP — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:ROP-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: ROP\nNombre: Roper Technologies\, Inc.\nFuente: nasdaq
+ \nEstado: confirmado\nEPS estimado: $5.98\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:RTX — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:RTX-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: RTX\nNombre: RTX Corporation\nFuente: nasdaq\nEstado: 
+ confirmado\nEPS estimado: $1.82\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:STX — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:STX-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: STX\nNombre: Seagate Technology Holdings PLC\nFuente: 
+ nasdaq\nEstado: confirmado\nEPS estimado: $8.97\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SYBT — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:SYBT-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: SYBT\nNombre: Stock Yards Bancorp\, Inc.\nFuente: nasd
+ aq\nEstado: confirmado\nEPS estimado: $1.41\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SYF — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:SYF-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: SYF\nNombre: Synchrony Financial\nFuente: nasdaq\nEsta
+ do: confirmado\nEPS estimado: $2\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SYY — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:SYY-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: SYY\nNombre: Sysco Corporation\nFuente: nasdaq\nEstado
+ : confirmado\nEPS estimado: $1.06\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TRMK — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:TRMK-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: TRMK\nNombre: Trustmark Corporation\nFuente: nasdaq\nE
+ stado: confirmado\nEPS estimado: $1.02\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TXN — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:TXN-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: TXN\nNombre: Texas Instruments Incorporated\nFuente: n
+ asdaq\nEstado: confirmado\nEPS estimado: $2.61\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:UMBF — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:UMBF-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: UMBF\nNombre: UMB Financial Corporation\nFuente: nasda
+ q\nEstado: confirmado\nEPS estimado: $3.33\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:UNH — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:UNH-2026-Q4@trading-calendars
+SEQUENCE:1
+DESCRIPTION:Ticker: UNH\nNombre: UnitedHealth Group Incorporated\nFuente: 
+ nasdaq\nEstado: confirmado\nEPS estimado: $2.28\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:UNP — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:UNP-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: UNP\nNombre: Union Pacific Corporation\nFuente: nasdaq
+ \nEstado: confirmado\nEPS estimado: $3.31\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:UPS — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:UPS-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: UPS\nNombre: United Parcel Service\, Inc.\nFuente: nas
+ daq\nEstado: confirmado\nEPS estimado: $2.77\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:V — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:V-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: V\nNombre: VISA INC - CLASS A\nFuente: alphavantage\nE
- stado: estimado\nEPS estimado: 3.63\nGenerado: 2026-11-30
+ stado: estimado\nEPS estimado: 3.63\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:FBP — resultados (ESTIMADO)
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270128
-DTSTAMP:20261130T162059Z
-UID:FBP-2026-Q4@trading-calendars
+SUMMARY:WSBC — resultados (confirmado)
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261207T163004Z
+UID:WSBC-2026-Q4@trading-calendars
 SEQUENCE:0
-DESCRIPTION:Ticker: FBP\nNombre: FIRST BANCORP PR\nFuente: alphavantage\nE
- stado: estimado\nEPS estimado: 0.59\nGenerado: 2026-11-30
+DESCRIPTION:Ticker: WSBC\nNombre: WesBanco\, Inc.\nFuente: nasdaq\nEstado:
+  confirmado\nEPS estimado: $0.89\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:MSFT — resultados (ESTIMADO)
+SUMMARY:ADP — resultados (confirmado)
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
+UID:ADP-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: ADP\nNombre: Automatic Data Processing\, Inc.\nFuente:
+  nasdaq\nEstado: confirmado\nEPS estimado: $2.91\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:APH — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:APH-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: APH\nNombre: Amphenol Corporation\nFuente: nasdaq\nEst
+ ado: confirmado\nEPS estimado: $0.82\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ARXS — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:ARXS-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: ARXS\nNombre: Arxis\, Inc.\nFuente: nasdaq\nEstado: co
+ nfirmado\nEPS estimado: $0.22\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ASML — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:ASML-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: ASML\nNombre: ASML Holding N.V.\nFuente: nasdaq\nEstad
+ o: confirmado\nEPS estimado: $17.08\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AVT — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:AVT-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: AVT\nNombre: Avnet\, Inc.\nFuente: nasdaq\nEstado: con
+ firmado\nEPS estimado: $4.01\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AXS — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:AXS-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: AXS\nNombre: Axis Capital Holdings Limited\nFuente: na
+ sdaq\nEstado: confirmado\nEPS estimado: $3.08\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BBT — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:BBT-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: BBT\nNombre: Beacon Financial Corporation\nFuente: nas
+ daq\nEstado: confirmado\nEPS estimado: $0.78\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BMI — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:BMI-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: BMI\nNombre: Badger Meter\, Inc.\nFuente: nasdaq\nEsta
+ do: confirmado\nEPS estimado: $1.25\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CALX — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:CALX-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: CALX\nNombre: Calix\, Inc\nFuente: nasdaq\nEstado: con
+ firmado\nEPS estimado: $0.18\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CHRW — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:CHRW-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: CHRW\nNombre: C.H. Robinson Worldwide\, Inc.\nFuente: 
+ nasdaq\nEstado: confirmado\nEPS estimado: $1.59\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CLS — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:CLS-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: CLS\nNombre: Celestica\, Inc.\nFuente: nasdaq\nEstado:
+  confirmado\nEPS estimado: $3.46\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CP — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:CP-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: CP\nNombre: Canadian Pacific Kansas City Limited\nFuen
+ te: nasdaq\nEstado: confirmado\nEPS estimado: $1.10\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CVSA — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:CVSA-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: CVSA\nNombre: Covista Inc.\nFuente: nasdaq\nEstado: co
+ nfirmado\nEPS estimado: $2.08\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:DHR — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:DHR-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: DHR\nNombre: Danaher Corporation\nFuente: nasdaq\nEsta
+ do: confirmado\nEPS estimado: $2.49\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:EAT — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:EAT-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: EAT\nNombre: Brinker International\, Inc.\nFuente: nas
+ daq\nEstado: confirmado\nEPS estimado: $3.25\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:EDU — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:EDU-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: EDU\nNombre: New Oriental Education & Technology Group
+ \, Inc.\nFuente: nasdaq\nEstado: confirmado\nEPS estimado: $0.38\nGenerado
+ : 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ELS — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:ELS-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: ELS\nNombre: Equity Lifestyle Properties\, Inc.\nFuent
+ e: nasdaq\nEstado: confirmado\nEPS estimado: $0.82\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ELV — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:ELV-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: ELV\nNombre: Elevance Health\, Inc.\nFuente: nasdaq\nE
+ stado: confirmado\nEPS estimado: $2.10\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:EXTR — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:EXTR-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: EXTR\nNombre: Extreme Networks\, Inc.\nFuente: nasdaq\
+ nEstado: confirmado\nEPS estimado: $0.20\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FFBC — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:FFBC-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: FFBC\nNombre: First Financial Bancorp.\nFuente: nasdaq
+ \nEstado: confirmado\nEPS estimado: $0.85\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FIBK — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:FIBK-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: FIBK\nNombre: First Interstate BancSystem\, Inc.\nFuen
+ te: nasdaq\nEstado: confirmado\nEPS estimado: $0.70\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FICO — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:FICO-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: FICO\nNombre: Fair Isaac Corporation\nFuente: nasdaq\n
+ Estado: confirmado\nEPS estimado: $8.42\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:GD — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:GD-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: GD\nNombre: General Dynamics Corporation\nFuente: nasd
+ aq\nEstado: confirmado\nEPS estimado: $4.51\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:GEV — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:GEV-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: GEV\nNombre: GE Vernova Inc.\nFuente: nasdaq\nEstado: 
+ confirmado\nEPS estimado: $6.89\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:GIB — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:GIB-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: GIB\nNombre: CGI Inc.\nFuente: nasdaq\nEstado: confirm
+ ado\nEPS estimado: $1.64\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:GLW — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:GLW-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: GLW\nNombre: Corning Incorporated\nFuente: nasdaq\nEst
+ ado: confirmado\nEPS estimado: $0.98\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HLI — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:HLI-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: HLI\nNombre: Houlihan Lokey\, Inc.\nFuente: nasdaq\nEs
+ tado: confirmado\nEPS estimado: $2.02\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HONA — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:HONA-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: HONA\nNombre: Honeywell Aerospace Inc.\nFuente: nasdaq
+ \nEstado: confirmado\nEPS estimado: $2.13\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HWKN — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:HWKN-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: HWKN\nNombre: Hawkins\, Inc.\nFuente: nasdaq\nEstado: 
+ confirmado\nEPS estimado: $0.72\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HXL — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:HXL-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: HXL\nNombre: Hexcel Corporation\nFuente: nasdaq\nEstad
+ o: confirmado\nEPS estimado: $0.63\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:IBM — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:IBM-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: IBM\nNombre: International Business Machines Corporati
+ on\nFuente: nasdaq\nEstado: confirmado\nEPS estimado: $4.63\nGenerado: 202
+ 6-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:JMKE — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:JMKE-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: JMKE\nNombre: Jersey Mike's Subs Inc.\nFuente: nasdaq\
+ nEstado: confirmado\nEPS estimado: $0.15\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LBRT — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:LBRT-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: LBRT\nNombre: Liberty Energy Inc.\nFuente: nasdaq\nEst
+ ado: confirmado\nEPS estimado: ($0.02)\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LEVI — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:LEVI-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: LEVI\nNombre: Levi Strauss & Co.\nFuente: nasdaq\nEsta
+ do: confirmado\nEPS estimado: $0.38\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LFUS — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:LFUS-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: LFUS\nNombre: Littelfuse\, Inc.\nFuente: nasdaq\nEstad
+ o: confirmado\nEPS estimado: $5.15\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LII — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:LII-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: LII\nNombre: Lennox International\, Inc.\nFuente: nasd
+ aq\nEstado: confirmado\nEPS estimado: $3.44\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LPL — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:LPL-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: LPL\nNombre: LG Display Co.\, Ltd.\nFuente: nasdaq\nEs
+ tado: confirmado\nEPS estimado: $0.16\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LRCX — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:LRCX-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: LRCX\nNombre: Lam Research Corporation\nFuente: nasdaq
+ \nEstado: confirmado\nEPS estimado: $2.34\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LSTR — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:LSTR-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: LSTR\nNombre: Landstar System\, Inc.\nFuente: nasdaq\n
+ Estado: confirmado\nEPS estimado: $1.51\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LUV — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:LUV-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: LUV\nNombre: Southwest Airlines Company\nFuente: nasda
+ q\nEstado: confirmado\nEPS estimado: $0.74\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LVS — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:LVS-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: LVS\nNombre: Las Vegas Sands Corp.\nFuente: nasdaq\nEs
+ tado: confirmado\nEPS estimado: $0.75\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MBIN — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:MBIN-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: MBIN\nNombre: Merchants Bancorp\nFuente: nasdaq\nEstad
+ o: confirmado\nEPS estimado: $1.41\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:META — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:META-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: META\nNombre: Meta Platforms\, Inc.\nFuente: nasdaq\nE
+ stado: confirmado\nEPS estimado: $8.14\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MHO — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:MHO-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: MHO\nNombre: M/I Homes\, Inc.\nFuente: nasdaq\nEstado:
+  confirmado\nEPS estimado: $2.50\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MSCI — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:MSCI-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: MSCI\nNombre: MSCI Inc.\nFuente: nasdaq\nEstado: confi
+ rmado\nEPS estimado: $5.09\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MSFT — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
 UID:MSFT-2026-Q4@trading-calendars
 SEQUENCE:0
-DESCRIPTION:Ticker: MSFT\nNombre: MICROSOFT CORPORATION\nFuente: alphavant
- age\nEstado: estimado\nEPS estimado: 4.85\nGenerado: 2026-11-30
+DESCRIPTION:Ticker: MSFT\nNombre: Microsoft Corporation\nFuente: nasdaq\nE
+ stado: confirmado\nEPS estimado: $4.86\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:NFG — resultados (ESTIMADO)
+SUMMARY:MTH — resultados (confirmado)
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
+UID:MTH-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: MTH\nNombre: Meritage Homes Corporation\nFuente: nasda
+ q\nEstado: confirmado\nEPS estimado: $0.93\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MUR — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:MUR-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: MUR\nNombre: Murphy Oil Corporation\nFuente: nasdaq\nE
+ stado: confirmado\nEPS estimado: $1.35\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NFG — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
 UID:NFG-2026-Q4@trading-calendars
 SEQUENCE:0
-DESCRIPTION:Ticker: NFG\nNombre: NATIONAL FUEL GAS COMPANY\nFuente: alphav
- antage\nEstado: estimado\nEPS estimado: 2.13\nGenerado: 2026-11-30
+DESCRIPTION:Ticker: NFG\nNombre: National Fuel Gas Company\nFuente: nasdaq
+ \nEstado: confirmado\nEPS estimado: $1.86\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:OTIS — resultados (ESTIMADO)
+SUMMARY:NLY — resultados (confirmado)
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
+UID:NLY-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: NLY\nNombre: Annaly Capital Management Inc.\nFuente: n
+ asdaq\nEstado: confirmado\nEPS estimado: $0.78\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NOW — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:NOW-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: NOW\nNombre: ServiceNow\, Inc.\nFuente: nasdaq\nEstado
+ : confirmado\nEPS estimado: $0.62\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NVR — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:NVR-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: NVR\nNombre: NVR\, Inc.\nFuente: nasdaq\nEstado: confi
+ rmado\nEPS estimado: $96.83\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:OTIS — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
 UID:OTIS-2026-Q4@trading-calendars
 SEQUENCE:0
-DESCRIPTION:Ticker: OTIS\nNombre: OTIS WORLDWIDE CORP\nFuente: alphavantag
- e\nEstado: estimado\nEPS estimado: 1.08\nGenerado: 2026-11-30
+DESCRIPTION:Ticker: OTIS\nNombre: Otis Worldwide Corporation\nFuente: nasd
+ aq\nEstado: confirmado\nEPS estimado: $1.09\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PB — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:PB-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: PB\nNombre: Prosperity Bancshares\, Inc.\nFuente: nasd
+ aq\nEstado: confirmado\nEPS estimado: $1.69\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PGR — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:PGR-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: PGR\nNombre: Progressive Corporation (The)\nFuente: na
+ sdaq\nEstado: confirmado\nEPS estimado: $4.05\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PLXS — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:PLXS-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: PLXS\nNombre: Plexus Corp.\nFuente: nasdaq\nEstado: co
+ nfirmado\nEPS estimado: $2.28\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:RJF — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:RJF-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: RJF\nNombre: Raymond James Financial\, Inc.\nFuente: n
+ asdaq\nEstado: confirmado\nEPS estimado: $3.33\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SBUX — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:SBUX-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: SBUX\nNombre: Starbucks Corporation\nFuente: nasdaq\nE
+ stado: confirmado\nEPS estimado: $0.75\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SCCO — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:SCCO-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: SCCO\nNombre: Southern Copper Corporation\nFuente: nas
+ daq\nEstado: confirmado\nEPS estimado: $2.17\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SEIC — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:SEIC-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: SEIC\nNombre: SEI Investments Company\nFuente: nasdaq\
+ nEstado: confirmado\nEPS estimado: $1.67\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SF — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:SF-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: SF\nNombre: Stifel Financial Corporation\nFuente: nasd
+ aq\nEstado: confirmado\nEPS estimado: $1.86\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SLG — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:SLG-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: SLG\nNombre: SL Green Realty Corp\nFuente: nasdaq\nEst
+ ado: confirmado\nEPS estimado: $2.21\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SMG — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:SMG-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: SMG\nNombre: Scotts Miracle-Gro Company (The)\nFuente:
+  nasdaq\nEstado: confirmado\nEPS estimado: $1\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:T — resultados (confirmado\, antes de apertura)
+DTSTART;TZID=America/New_York:20270127T080000
+DTEND;TZID=America/New_York:20270127T081500
+DTSTAMP:20261207T163004Z
+UID:T-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: T\nNombre: AT&T Inc.\nFuente: nasdaq\nEstado: confirma
+ do\nEPS estimado: $0.53\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TEVA — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:TEVA-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: TEVA\nNombre: Teva Pharmaceutical Industries Limited\n
+ Fuente: nasdaq\nEstado: confirmado\nEPS estimado: $0.67\nGenerado: 2026-12
+ -07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TOP — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:TOP-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: TOP\nNombre: TOP Financial Group Limited\nFuente: nasd
+ aq\nEstado: confirmado\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TOWN — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:TOWN-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: TOWN\nNombre: Towne Bank\nFuente: nasdaq\nEstado: conf
+ irmado\nEPS estimado: $0.77\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TSLA — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:TSLA-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: TSLA\nNombre: Tesla\, Inc.\nFuente: nasdaq\nEstado: co
+ nfirmado\nEPS estimado: $0.24\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TTEK — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:TTEK-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: TTEK\nNombre: Tetra Tech\, Inc.\nFuente: nasdaq\nEstad
+ o: confirmado\nEPS estimado: $0.37\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TXT — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:TXT-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: TXT\nNombre: Textron Inc.\nFuente: nasdaq\nEstado: con
+ firmado\nEPS estimado: $1.81\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:UMC — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:UMC-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: UMC\nNombre: United Microelectronics Corporation\nFuen
+ te: nasdaq\nEstado: confirmado\nEPS estimado: $0.19\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:URI — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:URI-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: URI\nNombre: United Rentals\, Inc.\nFuente: nasdaq\nEs
+ tado: confirmado\nEPS estimado: $13.90\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VFC — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:VFC-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: VFC\nNombre: V.F. Corporation\nFuente: nasdaq\nEstado:
+  confirmado\nEPS estimado: $0.64\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VIAV — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:VIAV-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: VIAV\nNombre: Viavi Solutions Inc.\nFuente: nasdaq\nEs
+ tado: confirmado\nEPS estimado: $0.46\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:WM — resultados (confirmado)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261207T163004Z
+UID:WM-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: WM\nNombre: Waste Management\, Inc.\nFuente: nasdaq\nE
+ stado: confirmado\nEPS estimado: $2.06\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AA — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:AA-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: AA\nNombre: Alcoa Corporation\nFuente: nasdaq\nEstado:
+  confirmado\nEPS estimado: $1.49\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AAPL — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:AAPL-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: AAPL\nNombre: APPLE INC\nFuente: alphavantage\nEstado:
-  estimado\nGenerado: 2026-11-30
+  estimado\nEPS estimado: 2.91\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ABCB — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:ABCB-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: ABCB\nNombre: AMERIS BANCORP\nFuente: alphavantage\nEs
- tado: estimado\nEPS estimado: 1.71\nGenerado: 2026-11-30
+ tado: estimado\nEPS estimado: 1.71\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ABT — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:ABT-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: ABT\nNombre: Abbott Laboratories\nFuente: nasdaq\nEsta
+ do: confirmado\nEPS estimado: $1.64\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ALK — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:ALK-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: ALK\nNombre: Alaska Air Group\, Inc.\nFuente: nasdaq\n
+ Estado: confirmado\nEPS estimado: ($2.05)\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ASB — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:ASB-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: ASB\nNombre: Associated Banc-Corp\nFuente: nasdaq\nEst
+ ado: confirmado\nEPS estimado: $0.80\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AUB — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:AUB-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: AUB\nNombre: Atlantic Union Bankshares Corporation\nFu
+ ente: nasdaq\nEstado: confirmado\nEPS estimado: $0.98\nGenerado: 2026-12-0
+ 7
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BANF — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:BANF-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: BANF\nNombre: BancFirst Corporation\nFuente: nasdaq\nE
+ stado: confirmado\nEPS estimado: $1.97\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CATY — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:CATY-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: CATY\nNombre: Cathay General Bancorp\nFuente: nasdaq\n
+ Estado: confirmado\nEPS estimado: $1.50\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CBSH — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:CBSH-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: CBSH\nNombre: Commerce Bancshares\, Inc.\nFuente: nasd
+ aq\nEstado: confirmado\nEPS estimado: $1.03\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CNS — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:CNS-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: CNS\nNombre: Cohen & Steers Inc\nFuente: nasdaq\nEstad
+ o: confirmado\nEPS estimado: $0.81\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:COF — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:COF-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: COF\nNombre: Capital One Financial Corporation\nFuente
+ : nasdaq\nEstado: confirmado\nEPS estimado: $4.95\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:COLB — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:COLB-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: COLB\nNombre: Columbia Banking System\, Inc.\nFuente: 
+ nasdaq\nEstado: confirmado\nEPS estimado: $0.80\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CSX — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:CSX-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: CSX\nNombre: CSX Corporation\nFuente: nasdaq\nEstado: 
+ confirmado\nEPS estimado: $0.53\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CUBI — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:CUBI-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: CUBI\nNombre: Customers Bancorp\, Inc\nFuente: nasdaq\
+ nEstado: confirmado\nEPS estimado: $2.28\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:DOV — resultados (confirmado\, antes de apertura)
+DTSTART;TZID=America/New_York:20270128T080000
+DTEND;TZID=America/New_York:20270128T081500
+DTSTAMP:20261207T163004Z
+UID:DOV-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: DOV\nNombre: Dover Corporation\nFuente: nasdaq\nEstado
+ : confirmado\nEPS estimado: $2.79\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:EBC — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:EBC-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: EBC\nNombre: Eastern Bankshares\, Inc.\nFuente: nasdaq
+ \nEstado: confirmado\nEPS estimado: $0.51\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:EWBC — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:EWBC-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: EWBC\nNombre: East West Bancorp\, Inc.\nFuente: nasdaq
+ \nEstado: confirmado\nEPS estimado: $2.80\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FCX — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:FCX-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: FCX\nNombre: Freeport-McMoran\, Inc.\nFuente: nasdaq\n
+ Estado: confirmado\nEPS estimado: $0.91\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FFIN — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:FFIN-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: FFIN\nNombre: First Financial Bankshares\, Inc.\nFuent
+ e: nasdaq\nEstado: confirmado\nEPS estimado: $0.53\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:GBCI — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:GBCI-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: GBCI\nNombre: Glacier Bancorp\, Inc.\nFuente: nasdaq\n
+ Estado: confirmado\nEPS estimado: $0.84\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:GE — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:GE-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: GE\nNombre: GE Aerospace\nFuente: nasdaq\nEstado: conf
+ irmado\nEPS estimado: $2.03\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HBAN — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:HBAN-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: HBAN\nNombre: Huntington Bancshares Incorporated\nFuen
+ te: nasdaq\nEstado: confirmado\nEPS estimado: $0.41\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:INDB — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:INDB-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: INDB\nNombre: Independent Bank Corp.\nFuente: nasdaq\n
+ Estado: confirmado\nEPS estimado: $1.98\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:INTC — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:INTC-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: INTC\nNombre: Intel Corporation\nFuente: nasdaq\nEstad
+ o: confirmado\nEPS estimado: $0.15\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ISRG — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:ISRG-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: ISRG\nNombre: Intuitive Surgical\, Inc.\nFuente: nasda
+ q\nEstado: confirmado\nEPS estimado: $2.47\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MBLY — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:MBLY-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: MBLY\nNombre: Mobileye Global Inc.\nFuente: nasdaq\nEs
+ tado: confirmado\nEPS estimado: ($0.02)\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MKC — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:MKC-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: MKC\nNombre: McCormick & Company\, Incorporated\nFuent
+ e: nasdaq\nEstado: confirmado\nEPS estimado: $0.77\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MKC.V — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:MKC.V-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: MKC.V\nNombre: McCormick & Company\, Incorporated\nFue
+ nte: nasdaq\nEstado: confirmado\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NG — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:NG-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: NG\nNombre: NovaGold Corp\nFuente: nasdaq\nEstado: con
+ firmado\nEPS estimado: $0.08\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NOK — resultados (confirmado\, antes de apertura)
+DTSTART;TZID=America/New_York:20270128T080000
+DTEND;TZID=America/New_York:20270128T081500
+DTSTAMP:20261207T163004Z
+UID:NOK-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: NOK\nNombre: Nokia Corporation\nFuente: nasdaq\nEstado
+ : confirmado\nEPS estimado: $0.17\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NTRS — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:NTRS-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: NTRS\nNombre: Northern Trust Corporation\nFuente: nasd
+ aq\nEstado: confirmado\nEPS estimado: $3.08\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ORI — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:ORI-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: ORI\nNombre: Old Republic International Corporation\nF
+ uente: nasdaq\nEstado: confirmado\nEPS estimado: $0.73\nGenerado: 2026-12-
+ 07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PG — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:PG-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: PG\nNombre: Procter & Gamble Company (The)\nFuente: na
+ sdaq\nEstado: confirmado\nEPS estimado: $1.81\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PHM — resultados (confirmado\, antes de apertura)
+DTSTART;TZID=America/New_York:20270128T080000
+DTEND;TZID=America/New_York:20270128T081500
+DTSTAMP:20261207T163004Z
+UID:PHM-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: PHM\nNombre: PulteGroup\, Inc.\nFuente: nasdaq\nEstado
+ : confirmado\nEPS estimado: $2.47\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SLM — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:SLM-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: SLM\nNombre: SLM Corporation\nFuente: nasdaq\nEstado: 
+ confirmado\nEPS estimado: $0.35\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SRCE — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:SRCE-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: SRCE\nNombre: 1st Source Corporation\nFuente: nasdaq\n
+ Estado: confirmado\nEPS estimado: $1.91\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SSB — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:SSB-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: SSB\nNombre: SouthState Bank Corporation\nFuente: nasd
+ aq\nEstado: confirmado\nEPS estimado: $2.42\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:TFSL — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:TFSL-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: TFSL\nNombre: TFS FINANCIAL CORPORATION\nFuente: alpha
- vantage\nEstado: estimado\nEPS estimado: 0.09\nGenerado: 2026-11-30
+ vantage\nEstado: estimado\nEPS estimado: 0.09\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:UBSI — resultados (confirmado)
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261207T163004Z
+UID:UBSI-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: UBSI\nNombre: United Bankshares\, Inc.\nFuente: nasdaq
+ \nEstado: confirmado\nEPS estimado: $0.97\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VLO — resultados (confirmado\, antes de apertura)
+DTSTART;TZID=America/New_York:20270128T080000
+DTEND;TZID=America/New_York:20270128T081500
+DTSTAMP:20261207T163004Z
+UID:VLO-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: VLO\nNombre: Valero Energy Corporation\nFuente: nasdaq
+ \nEstado: confirmado\nEPS estimado: $19.32\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ALV — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:ALV-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: ALV\nNombre: Autoliv\, Inc.\nFuente: nasdaq\nEstado: c
+ onfirmado\nEPS estimado: $3.56\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AON — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:AON-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: AON\nNombre: Aon plc\nFuente: nasdaq\nEstado: confirma
+ do\nEPS estimado: $4.74\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:APD — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:APD-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: APD\nNombre: Air Products and Chemicals\, Inc.\nFuente
+ : nasdaq\nEstado: confirmado\nEPS estimado: $3.44\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ARCB — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:ARCB-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: ARCB\nNombre: ArcBest Corporation\nFuente: nasdaq\nEst
+ ado: confirmado\nEPS estimado: $2.18\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AXP — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:AXP-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: AXP\nNombre: American Express Company\nFuente: nasdaq\
+ nEstado: confirmado\nEPS estimado: $4.31\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BBUC — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:BBUC-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: BBUC\nNombre: Brookfield Business Corporation\nFuente:
+  nasdaq\nEstado: confirmado\nEPS estimado: $1.59\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BEN — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:BEN-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: BEN\nNombre: Franklin Templeton\, Inc.\nFuente: nasdaq
+ \nEstado: confirmado\nEPS estimado: $0.73\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BEP — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:BEP-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: BEP\nNombre: Brookfield Renewable Partners L.P.\nFuent
+ e: nasdaq\nEstado: confirmado\nEPS estimado: ($0.61)\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BEPC — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:BEPC-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: BEPC\nNombre: Brookfield Renewable Corporation\nFuente
+ : nasdaq\nEstado: confirmado\nEPS estimado: ($0.25)\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BSAC — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:BSAC-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: BSAC\nNombre: Banco Santander Chile\nFuente: nasdaq\nE
+ stado: confirmado\nEPS estimado: $0.66\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CHD — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:CHD-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: CHD\nNombre: Church & Dwight Company\, Inc.\nFuente: n
+ asdaq\nEstado: confirmado\nEPS estimado: $1.01\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CHTR — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:CHTR-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: CHTR\nNombre: Charter Communications\, Inc.\nFuente: n
+ asdaq\nEstado: confirmado\nEPS estimado: $9.17\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CL — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:CL-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: CL\nNombre: Colgate-Palmolive Company\nFuente: nasdaq\
+ nEstado: confirmado\nEPS estimado: $0.98\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CNI — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:CNI-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: CNI\nNombre: Canadian National Railway Company\nFuente
+ : nasdaq\nEstado: confirmado\nEPS estimado: $1.56\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CVX — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:CVX-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: CVX\nNombre: Chevron Corporation\nFuente: nasdaq\nEsta
+ do: confirmado\nEPS estimado: $5.89\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FHB — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:FHB-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: FHB\nNombre: First Hawaiian\, Inc.\nFuente: nasdaq\nEs
+ tado: confirmado\nEPS estimado: $0.58\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FLG — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:FLG-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: FLG\nNombre: Flagstar Bank\, N.A.\nFuente: nasdaq\nEst
+ ado: confirmado\nEPS estimado: $0.03\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:GNTX — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:GNTX-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: GNTX\nNombre: Gentex Corporation\nFuente: nasdaq\nEsta
+ do: confirmado\nEPS estimado: $0.47\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:IESC — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:IESC-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: IESC\nNombre: IES Holdings\, Inc.\nFuente: nasdaq\nEst
+ ado: confirmado\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:IMO — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:IMO-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: IMO\nNombre: Imperial Oil Limited\nFuente: nasdaq\nEst
+ ado: confirmado\nEPS estimado: $4.12\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LYB — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:LYB-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: LYB\nNombre: LyondellBasell Industries NV\nFuente: nas
+ daq\nEstado: confirmado\nEPS estimado: $1.60\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MCHB — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:MCHB-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: MCHB\nNombre: Mechanics Bancorp\nFuente: nasdaq\nEstad
+ o: confirmado\nEPS estimado: $0.28\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MOG.B — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:MOG.B-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: MOG.B\nNombre: Moog Inc.\nFuente: nasdaq\nEstado: conf
+ irmado\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NMR — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:NMR-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: NMR\nNombre: Nomura Holdings Inc ADR\nFuente: nasdaq\n
+ Estado: confirmado\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:REGN — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:REGN-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: REGN\nNombre: Regeneron Pharmaceuticals\, Inc.\nFuente
+ : nasdaq\nEstado: confirmado\nEPS estimado: $22.67\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SMFG — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:SMFG-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: SMFG\nNombre: Sumitomo Mitsui Financial Group Inc\nFue
+ nte: nasdaq\nEstado: confirmado\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SOFI — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:SOFI-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: SOFI\nNombre: SoFi Technologies\, Inc.\nFuente: nasdaq
+ \nEstado: confirmado\nEPS estimado: $0.20\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VZ — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:VZ-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: VZ\nNombre: Verizon Communications Inc.\nFuente: nasda
+ q\nEstado: confirmado\nEPS estimado: $1.15\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:WT — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:WT-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: WT\nNombre: WisdomTree\, Inc.\nFuente: nasdaq\nEstado:
+  confirmado\nEPS estimado: $0.31\nGenerado: 2026-12-07
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:XOM — resultados (confirmado)
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261207T163004Z
+UID:XOM-2026-Q4@trading-calendars
+SEQUENCE:0
+DESCRIPTION:Ticker: XOM\nNombre: ExxonMobil Holdings Corporation\nFuente: 
+ nasdaq\nEstado: confirmado\nEPS estimado: $4.29\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HRB — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:HRB-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: HRB\nNombre: H&R BLOCK INC\nFuente: alphavantage\nEsta
- do: estimado\nEPS estimado: -2.02\nGenerado: 2026-11-30
+ do: estimado\nEPS estimado: -2.02\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:PFE — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:PFE-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: PFE\nNombre: PFIZER INC\nFuente: alphavantage\nEstado:
-  estimado\nEPS estimado: 0.69\nGenerado: 2026-11-30
+  estimado\nEPS estimado: 0.69\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ARM — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:ARM-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: ARM\nNombre: ARM HOLDINGS PLC.\nFuente: alphavantage\n
- Estado: estimado\nEPS estimado: 0.56\nGenerado: 2026-11-30
+ Estado: estimado\nEPS estimado: 0.56\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:DHT — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:DHT-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: DHT\nNombre: DHT HOLDINGS INC\nFuente: alphavantage\nE
- stado: estimado\nEPS estimado: 2.83\nGenerado: 2026-11-30
+ stado: estimado\nEPS estimado: 2.83\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SAN — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:SAN-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: SAN\nNombre: BANCO SANTANDER S.A.\nFuente: alphavantag
- e\nEstado: estimado\nEPS estimado: 0.32\nGenerado: 2026-11-30
+ e\nEstado: estimado\nEPS estimado: 0.32\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:VCTR — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:VCTR-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: VCTR\nNombre: VICTORY CAPITAL HOLDINGS INC - CLASS A\n
  Fuente: alphavantage\nEstado: estimado\nEPS estimado: 1.98\nGenerado: 2026
- -11-30
+ -12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:B — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:B-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: B\nNombre: BARRICK GOLD CORP\nFuente: alphavantage\nEs
- tado: estimado\nEPS estimado: 0.79\nGenerado: 2026-11-30
+ tado: estimado\nEPS estimado: 0.79\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:MWA — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:MWA-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: MWA\nNombre: MUELLER WATER PRODUCTS INC - SERIES A\nFu
  ente: alphavantage\nEstado: estimado\nEPS estimado: 0.29\nGenerado: 2026-1
- 1-30
+ 2-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OTEX — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:OTEX-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: OTEX\nNombre: OPEN TEXT CORP\nFuente: alphavantage\nEs
- tado: estimado\nEPS estimado: 0.99\nGenerado: 2026-11-30
+ tado: estimado\nEPS estimado: 0.99\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:UAA — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:UAA-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: UAA\nNombre: UNDER ARMOUR INC - CLASS A\nFuente: alpha
- vantage\nEstado: estimado\nEPS estimado: -0.01\nGenerado: 2026-11-30
+ vantage\nEstado: estimado\nEPS estimado: -0.01\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:MNDY — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:MNDY-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: MNDY\nNombre: MONDAY.COM LTD\nFuente: alphavantage\nEs
- tado: estimado\nEPS estimado: 1.67\nGenerado: 2026-11-30
+ tado: estimado\nEPS estimado: 1.67\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:MIR — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:MIR-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: MIR\nNombre: MIRION TECHNOLOGIES INC - CLASS A\nFuente
- : alphavantage\nEstado: estimado\nEPS estimado: 0.21\nGenerado: 2026-11-30
+ : alphavantage\nEstado: estimado\nEPS estimado: 0.21\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:TTWO — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:TTWO-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: TTWO\nNombre: TAKE-TWO INTERACTIVE SOFTWARE INC\nFuent
- e: alphavantage\nEstado: estimado\nEPS estimado: 1.78\nGenerado: 2026-11-3
- 0
+ e: alphavantage\nEstado: estimado\nEPS estimado: 1.78\nGenerado: 2026-12-0
+ 7
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AVTR — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:AVTR-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: AVTR\nNombre: AVANTOR INC\nFuente: alphavantage\nEstad
- o: estimado\nEPS estimado: 0.22\nGenerado: 2026-11-30
+ o: estimado\nEPS estimado: 0.22\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CXT — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:CXT-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: CXT\nNombre: CRANE NXT COMPANY\nFuente: alphavantage\n
- Estado: estimado\nEPS estimado: 1.38\nGenerado: 2026-11-30
+ Estado: estimado\nEPS estimado: 1.38\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:GCMG — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:GCMG-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: GCMG\nNombre: GCM GROSVENOR INC - CLASS A\nFuente: alp
- havantage\nEstado: estimado\nEPS estimado: 0.34\nGenerado: 2026-11-30
+ havantage\nEstado: estimado\nEPS estimado: 0.34\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:TEX — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:TEX-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: TEX\nNombre: TEREX CORP\nFuente: alphavantage\nEstado:
-  estimado\nEPS estimado: 1.07\nGenerado: 2026-11-30
+  estimado\nEPS estimado: 1.07\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ZBH — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:ZBH-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: ZBH\nNombre: ZIMMER BIOMET HOLDINGS INC\nFuente: alpha
- vantage\nEstado: estimado\nEPS estimado: 2.49\nGenerado: 2026-11-30
+ vantage\nEstado: estimado\nEPS estimado: 2.49\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AMG — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:AMG-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: AMG\nNombre: AFFILIATED MANAGERS GROUP INC\nFuente: al
- phavantage\nEstado: estimado\nEPS estimado: 12.04\nGenerado: 2026-11-30
+ phavantage\nEstado: estimado\nEPS estimado: 12.04\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HASI — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:HASI-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: HASI\nNombre: HANNON ARMSTRONG SUSTAINABLE INFRASTRUCT
  URE CAPITAL INC\nFuente: alphavantage\nEstado: estimado\nEPS estimado: 0.7
- 4\nGenerado: 2026-11-30
+ 4\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:RELX — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:RELX-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: RELX\nNombre: RELX PLC\nFuente: alphavantage\nEstado: 
- estimado\nGenerado: 2026-11-30
+ estimado\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CCJ — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:CCJ-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: CCJ\nNombre: CAMECO CORP\nFuente: alphavantage\nEstado
- : estimado\nEPS estimado: 0.38\nGenerado: 2026-11-30
+ : estimado\nEPS estimado: 0.38\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SGI — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:SGI-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: SGI\nNombre: TEMPUR SEALY INTERNATIONAL INC\nFuente: a
- lphavantage\nEstado: estimado\nEPS estimado: 0.69\nGenerado: 2026-11-30
+ lphavantage\nEstado: estimado\nEPS estimado: 0.69\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AMPL — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:AMPL-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: AMPL\nNombre: AMPLITUDE INC - CLASS A\nFuente: alphava
- ntage\nEstado: estimado\nEPS estimado: 0.06\nGenerado: 2026-11-30
+ ntage\nEstado: estimado\nEPS estimado: 0.06\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AWR — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:AWR-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: AWR\nNombre: AMERICAN STATES WATER COMPANY\nFuente: al
- phavantage\nEstado: estimado\nEPS estimado: 0.7\nGenerado: 2026-11-30
+ phavantage\nEstado: estimado\nEPS estimado: 0.7\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BTG — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:BTG-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: BTG\nNombre: B2GOLD CORP\nFuente: alphavantage\nEstado
- : estimado\nEPS estimado: 0.17\nGenerado: 2026-11-30
+ : estimado\nEPS estimado: 0.17\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CNH — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:CNH-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: CNH\nNombre: CNH INDUSTRIAL NV\nFuente: alphavantage\n
- Estado: estimado\nEPS estimado: 0.21\nGenerado: 2026-11-30
+ Estado: estimado\nEPS estimado: 0.21\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:EQX — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:EQX-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: EQX\nNombre: EQUINOX GOLD CORP\nFuente: alphavantage\n
- Estado: estimado\nEPS estimado: 0.31\nGenerado: 2026-11-30
+ Estado: estimado\nEPS estimado: 0.31\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:NESR — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:NESR-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: NESR\nNombre: NATIONAL ENERGY SERVICES REUNITED CORP\n
  Fuente: alphavantage\nEstado: estimado\nEPS estimado: 0.55\nGenerado: 2026
- -11-30
+ -12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:OXY — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:OXY-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: OXY\nNombre: OCCIDENTAL PETROLEUM CORP\nFuente: alphav
- antage\nEstado: estimado\nEPS estimado: 1.95\nGenerado: 2026-11-30
+ antage\nEstado: estimado\nEPS estimado: 1.95\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CWST — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:CWST-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: CWST\nNombre: CASELLA WASTE SYSTEMS INC - CLASS A\nFue
- nte: alphavantage\nEstado: estimado\nEPS estimado: 0.26\nGenerado: 2026-11
- -30
+ nte: alphavantage\nEstado: estimado\nEPS estimado: 0.26\nGenerado: 2026-12
+ -07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:MD — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:MD-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: MD\nNombre: PEDIATRIX MEDICAL GROUP INC\nFuente: alpha
- vantage\nEstado: estimado\nEPS estimado: 0.63\nGenerado: 2026-11-30
+ vantage\nEstado: estimado\nEPS estimado: 0.63\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ONTO — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:ONTO-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: ONTO\nNombre: ONTO INNOVATION INC\nFuente: alphavantag
- e\nEstado: estimado\nEPS estimado: 2.51\nGenerado: 2026-11-30
+ e\nEstado: estimado\nEPS estimado: 2.51\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:RIG — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:RIG-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: RIG\nNombre: TRANSOCEAN LTD\nFuente: alphavantage\nEst
- ado: estimado\nEPS estimado: 0.06\nGenerado: 2026-11-30
+ ado: estimado\nEPS estimado: 0.06\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ABCL — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:ABCL-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: ABCL\nNombre: ABCELLERA BIOLOGICS INC\nFuente: alphava
- ntage\nEstado: estimado\nEPS estimado: -0.17\nGenerado: 2026-11-30
+ ntage\nEstado: estimado\nEPS estimado: -0.17\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CCC — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:CCC-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: CCC\nNombre: CCC INTELLIGENT SOLUTIONS HOLDINGS INC\nF
  uente: alphavantage\nEstado: estimado\nEPS estimado: 0.13\nGenerado: 2026-
- 11-30
+ 12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CWEN — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:CWEN-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: CWEN\nNombre: CLEARWAY ENERGY INC - CLASS C\nFuente: a
- lphavantage\nEstado: estimado\nEPS estimado: -0.14\nGenerado: 2026-11-30
+ lphavantage\nEstado: estimado\nEPS estimado: -0.14\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:NOVT — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:NOVT-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: NOVT\nNombre: NOVANTA INC\nFuente: alphavantage\nEstad
- o: estimado\nEPS estimado: 1.02\nGenerado: 2026-11-30
+ o: estimado\nEPS estimado: 1.02\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ARQT — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:ARQT-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: ARQT\nNombre: ARCUTIS BIOTHERAPEUTICS INC\nFuente: alp
- havantage\nEstado: estimado\nEPS estimado: 0.21\nGenerado: 2026-11-30
+ havantage\nEstado: estimado\nEPS estimado: 0.21\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CEG — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:CEG-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: CEG\nNombre: CONSTELLATION ENERGY CORPORATION\nFuente:
-  alphavantage\nEstado: estimado\nEPS estimado: 3.03\nGenerado: 2026-11-30
+  alphavantage\nEstado: estimado\nEPS estimado: 3.03\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AMBP — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:AMBP-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: AMBP\nNombre: ARDAGH METAL PACKAGING S.A.\nFuente: alp
- havantage\nEstado: estimado\nEPS estimado: 0.02\nGenerado: 2026-11-30
+ havantage\nEstado: estimado\nEPS estimado: 0.02\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:PRAX — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:PRAX-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: PRAX\nNombre: PRAXIS PRECISION MEDICINES INC\nFuente: 
- alphavantage\nEstado: estimado\nEPS estimado: -3.97\nGenerado: 2026-11-30
+ alphavantage\nEstado: estimado\nEPS estimado: -3.97\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:PRMB — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:PRMB-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: PRMB\nNombre: PRIMO BRANDS CORP - CLASS A\nFuente: alp
- havantage\nEstado: estimado\nEPS estimado: 0.32\nGenerado: 2026-11-30
+ havantage\nEstado: estimado\nEPS estimado: 0.32\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:RDNT — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:RDNT-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: RDNT\nNombre: RADNET INC\nFuente: alphavantage\nEstado
- : estimado\nEPS estimado: 0.26\nGenerado: 2026-11-30
+ : estimado\nEPS estimado: 0.26\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:RKLB — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:RKLB-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: RKLB\nNombre: ROCKET LAB USA INC\nFuente: alphavantage
- \nEstado: estimado\nEPS estimado: -0.05\nGenerado: 2026-11-30
+ \nEstado: estimado\nEPS estimado: -0.05\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:TTD — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:TTD-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: TTD\nNombre: TRADE DESK INC - CLASS A\nFuente: alphava
- ntage\nEstado: estimado\nEPS estimado: 0.29\nGenerado: 2026-11-30
+ ntage\nEstado: estimado\nEPS estimado: 0.29\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:DKL — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:DKL-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: DKL\nNombre: DELEK LOGISTICS PARTNERS LP\nFuente: alph
- avantage\nEstado: estimado\nEPS estimado: 1.21\nGenerado: 2026-11-30
+ avantage\nEstado: estimado\nEPS estimado: 1.21\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AAON — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:AAON-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: AAON\nNombre: AAON INC\nFuente: alphavantage\nEstado: 
- estimado\nEPS estimado: 0.7\nGenerado: 2026-11-30
+ estimado\nEPS estimado: 0.7\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ASTS — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:ASTS-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: ASTS\nNombre: AST SPACEMOBILE INC - CLASS A\nFuente: a
- lphavantage\nEstado: estimado\nEPS estimado: -0.44\nGenerado: 2026-11-30
+ lphavantage\nEstado: estimado\nEPS estimado: -0.44\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CIB — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:CIB-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: CIB\nNombre: BANCOLOMBIA S.A.\nFuente: alphavantage\nE
- stado: estimado\nEPS estimado: 3.14\nGenerado: 2026-11-30
+ stado: estimado\nEPS estimado: 3.14\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:HIMS — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:HIMS-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: HIMS\nNombre: HIMS & HERS HEALTH INC - CLASS A\nFuente
- : alphavantage\nEstado: estimado\nEPS estimado: 0.1\nGenerado: 2026-11-30
+ : alphavantage\nEstado: estimado\nEPS estimado: 0.1\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:TGTX — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:TGTX-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: TGTX\nNombre: TG THERAPEUTICS INC\nFuente: alphavantag
- e\nEstado: estimado\nEPS estimado: 0.6\nGenerado: 2026-11-30
+ e\nEstado: estimado\nEPS estimado: 0.6\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:XENE — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:XENE-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: XENE\nNombre: XENON PHARMACEUTICALS INC\nFuente: alpha
- vantage\nEstado: estimado\nEPS estimado: -1.15\nGenerado: 2026-11-30
+ vantage\nEstado: estimado\nEPS estimado: -1.15\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:NXE — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:NXE-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: NXE\nNombre: NEXGEN ENERGY LTD\nFuente: alphavantage\n
- Estado: estimado\nEPS estimado: -0.04\nGenerado: 2026-11-30
+ Estado: estimado\nEPS estimado: -0.04\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:IMNM — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:IMNM-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: IMNM\nNombre: IMMUNOME INC\nFuente: alphavantage\nEsta
- do: estimado\nEPS estimado: -0.64\nGenerado: 2026-11-30
+ do: estimado\nEPS estimado: -0.64\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:LINE — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:LINE-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: LINE\nNombre: LINEAGE INC\nFuente: alphavantage\nEstad
- o: estimado\nEPS estimado: -0.2\nGenerado: 2026-11-30
+ o: estimado\nEPS estimado: -0.2\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SOBO — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:SOBO-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: SOBO\nNombre: SOUTH BOW CORP\nFuente: alphavantage\nEs
- tado: estimado\nEPS estimado: 0.44\nGenerado: 2026-11-30
+ tado: estimado\nEPS estimado: 0.44\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:DFTX — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:DFTX-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: DFTX\nNombre: DEFINIUM THERAPEUTICS INC\nFuente: alpha
- vantage\nEstado: estimado\nEPS estimado: -0.53\nGenerado: 2026-11-30
+ vantage\nEstado: estimado\nEPS estimado: -0.53\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:TNGX — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:TNGX-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: TNGX\nNombre: TANGO THERAPEUTICS INC\nFuente: alphavan
- tage\nEstado: estimado\nEPS estimado: -0.39\nGenerado: 2026-11-30
+ tage\nEstado: estimado\nEPS estimado: -0.39\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ZYME — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:ZYME-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: ZYME\nNombre: ZYMEWORKS BC INC\nFuente: alphavantage\n
- Estado: estimado\nEPS estimado: 0.08\nGenerado: 2026-11-30
+ Estado: estimado\nEPS estimado: 0.08\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CTOS — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:CTOS-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: CTOS\nNombre: CUSTOM TRUCK ONE SOURCE INC\nFuente: alp
- havantage\nEstado: estimado\nEPS estimado: 0.09\nGenerado: 2026-11-30
+ havantage\nEstado: estimado\nEPS estimado: 0.09\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:TRVI — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:TRVI-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: TRVI\nNombre: TREVI THERAPEUTICS INC\nFuente: alphavan
- tage\nEstado: estimado\nEPS estimado: -0.14\nGenerado: 2026-11-30
+ tage\nEstado: estimado\nEPS estimado: -0.14\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:MBX — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:MBX-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: MBX\nNombre: MBX BIOSCIENCES INC\nFuente: alphavantage
- \nEstado: estimado\nEPS estimado: -0.93\nGenerado: 2026-11-30
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:MAZE — resultados (ESTIMADO)
-DTSTART;VALUE=DATE:20270325
-DTEND;VALUE=DATE:20270326
-DTSTAMP:20261130T162059Z
-UID:MAZE-2026-Q4@trading-calendars
-SEQUENCE:0
-DESCRIPTION:Ticker: MAZE\nNombre: MAZE THERAPEUTICS INC\nFuente: alphavant
- age\nEstado: estimado\nEPS estimado: -0.79\nGenerado: 2026-11-30
+ \nEstado: estimado\nEPS estimado: -0.93\nGenerado: 2026-12-07
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:USAR — resultados (ESTIMADO)
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
-DTSTAMP:20261130T162059Z
+DTSTAMP:20261207T163004Z
 UID:USAR-2026-Q4@trading-calendars
 SEQUENCE:0
 DESCRIPTION:Ticker: USAR\nNombre: USA RARE EARTH INC - CLASS A\nFuente: al
- phavantage\nEstado: estimado\nEPS estimado: -0.1\nGenerado: 2026-11-30
+ phavantage\nEstado: estimado\nEPS estimado: -0.1\nGenerado: 2026-12-07
 END:VEVENT
 END:VCALENDAR

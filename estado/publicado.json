@@ -1,4 +1,14 @@
 {
+  "AA-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "AAL-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "AAON-2026-Q4@trading-calendars": {
     "fecha": "2027-03-01",
     "franja": "desconocida",
@@ -21,6 +31,11 @@
   },
   "ABM-2026-Q4@trading-calendars": {
     "fecha": "2026-12-16",
+    "franja": "antes_apertura",
+    "sequence": 1
+  },
+  "ABT-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -44,23 +59,43 @@
     "franja": "tras_cierre",
     "sequence": 1
   },
-  "AEO-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-02",
-    "franja": "tras_cierre",
-    "sequence": 1
+  "ADP-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
   },
-  "AGX-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-03",
-    "franja": "tras_cierre",
-    "sequence": 1
+  "AGNC-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-25",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "AGYS-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-25",
+    "franja": "desconocida",
+    "sequence": 0
   },
   "AIR-2026-Q4@trading-calendars": {
     "fecha": "2027-01-05",
     "franja": "desconocida",
     "sequence": 0
   },
+  "AIT-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "ALK-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "ALLY-2026-Q4@trading-calendars": {
     "fecha": "2027-01-20",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "ALV-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -79,8 +114,33 @@
     "franja": "desconocida",
     "sequence": 0
   },
+  "AON-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "APD-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "APH-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "APLD-2026-Q4@trading-calendars": {
     "fecha": "2027-01-06",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "ARCB-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "ARE-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-25",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -94,10 +154,20 @@
     "franja": "desconocida",
     "sequence": 0
   },
-  "ASAN-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-01",
-    "franja": "tras_cierre",
-    "sequence": 1
+  "ARXS-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "ASB-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "ASML-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
   },
   "ASO-2026-Q4@trading-calendars": {
     "fecha": "2026-12-08",
@@ -106,6 +176,11 @@
   },
   "ASTS-2026-Q4@trading-calendars": {
     "fecha": "2027-03-01",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "AUB-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -119,6 +194,11 @@
     "franja": "tras_cierre",
     "sequence": 1
   },
+  "AVT-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "AVTR-2026-Q4@trading-calendars": {
     "fecha": "2027-02-10",
     "franja": "desconocida",
@@ -129,10 +209,20 @@
     "franja": "desconocida",
     "sequence": 0
   },
-  "AYI-2026-Q4@trading-calendars": {
-    "fecha": "2027-01-14",
+  "AXP-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
     "franja": "desconocida",
     "sequence": 0
+  },
+  "AXS-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "AYI-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-07",
+    "franja": "antes_apertura",
+    "sequence": 1
   },
   "AZO-2026-Q4@trading-calendars": {
     "fecha": "2026-12-08",
@@ -146,6 +236,11 @@
   },
   "B-2026-Q4@trading-calendars": {
     "fecha": "2027-02-04",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "BA-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -164,6 +259,11 @@
     "franja": "desconocida",
     "sequence": 0
   },
+  "BANF-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "BANR-2026-Q4@trading-calendars": {
     "fecha": "2027-01-20",
     "franja": "desconocida",
@@ -174,15 +274,45 @@
     "franja": "antes_apertura",
     "sequence": 1
   },
-  "BHP-2026-Q3@trading-calendars": {
-    "fecha": "2026-12-01",
+  "BBT-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
     "franja": "desconocida",
-    "sequence": 2
+    "sequence": 0
+  },
+  "BBUC-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "BEN-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "BEP-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "BEPC-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "BHP-2026-Q3@trading-calendars": {
+    "fecha": "2026-12-08",
+    "franja": "desconocida",
+    "sequence": 3
   },
   "BIRK-2026-Q3@trading-calendars": {
     "fecha": "2026-12-10",
     "franja": "antes_apertura",
     "sequence": 1
+  },
+  "BKR-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-25",
+    "franja": "desconocida",
+    "sequence": 0
   },
   "BKU-2026-Q4@trading-calendars": {
     "fecha": "2027-01-20",
@@ -194,23 +324,23 @@
     "franja": "desconocida",
     "sequence": 0
   },
+  "BMI-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "BMNR-2026-Q4@trading-calendars": {
     "fecha": "2027-01-12",
     "franja": "desconocida",
     "sequence": 0
   },
-  "BMO-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-02",
-    "franja": "antes_apertura",
-    "sequence": 1
-  },
-  "BNS-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-02",
-    "franja": "antes_apertura",
-    "sequence": 1
-  },
   "BNY-2026-Q4@trading-calendars": {
     "fecha": "2027-01-12",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "BOH-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-25",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -219,23 +349,43 @@
     "franja": "desconocida",
     "sequence": 0
   },
-  "BOX-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-01",
-    "franja": "tras_cierre",
-    "sequence": 1
+  "BPOP-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
   },
   "BRC-2026-Q4@trading-calendars": {
     "fecha": "2026-12-08",
     "franja": "antes_apertura",
     "sequence": 1
   },
+  "BRO-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-25",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "BRZE-2026-Q4@trading-calendars": {
     "fecha": "2026-12-08",
     "franja": "tras_cierre",
     "sequence": 1
   },
+  "BSAC-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "BTG-2026-Q4@trading-calendars": {
     "fecha": "2027-02-17",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "BUSE-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "BXP-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -250,12 +400,17 @@
     "sequence": 0
   },
   "CAG-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-18",
-    "franja": "desconocida",
-    "sequence": 0
+    "fecha": "2027-01-06",
+    "franja": "antes_apertura",
+    "sequence": 1
   },
   "CALM-2026-Q4@trading-calendars": {
     "fecha": "2027-01-06",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "CALX-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -263,6 +418,26 @@
     "fecha": "2026-12-08",
     "franja": "tras_cierre",
     "sequence": 1
+  },
+  "CATY-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "CBC-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "CBSH-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "CBU-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
   },
   "CCC-2026-Q4@trading-calendars": {
     "fecha": "2027-02-23",
@@ -289,10 +464,20 @@
     "franja": "desconocida",
     "sequence": 0
   },
-  "CHA-2026-Q3@trading-calendars": {
-    "fecha": "2026-11-30",
-    "franja": "antes_apertura",
-    "sequence": 1
+  "CHD-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "CHRW-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "CHTR-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
+    "franja": "desconocida",
+    "sequence": 0
   },
   "CHWY-2026-Q4@trading-calendars": {
     "fecha": "2026-12-09",
@@ -309,10 +494,15 @@
     "franja": "antes_apertura",
     "sequence": 1
   },
-  "CM-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-03",
-    "franja": "antes_apertura",
-    "sequence": 1
+  "CL-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "CLS-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
   },
   "CMC-2026-Q4@trading-calendars": {
     "fecha": "2027-01-14",
@@ -324,58 +514,88 @@
     "franja": "desconocida",
     "sequence": 0
   },
+  "CNI-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "CNM-2026-Q4@trading-calendars": {
     "fecha": "2026-12-08",
     "franja": "antes_apertura",
     "sequence": 1
   },
-  "CNXC-2026-Q4@trading-calendars": {
-    "fecha": "2027-01-12",
+  "CNS-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
     "franja": "desconocida",
     "sequence": 0
   },
-  "COO-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-03",
-    "franja": "tras_cierre",
-    "sequence": 1
+  "COF-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "COLB-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "desconocida",
+    "sequence": 0
   },
   "COST-2026-Q4@trading-calendars": {
     "fecha": "2026-12-10",
     "franja": "tras_cierre",
     "sequence": 1
   },
+  "CP-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "CPB-2026-Q4@trading-calendars": {
     "fecha": "2026-12-09",
     "franja": "antes_apertura",
     "sequence": 1
   },
-  "CPRT-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-01",
-    "franja": "antes_apertura",
-    "sequence": 1
+  "CR-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-25",
+    "franja": "desconocida",
+    "sequence": 0
   },
-  "CRDO-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-01",
-    "franja": "tras_cierre",
-    "sequence": 1
-  },
-  "CRM-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-02",
-    "franja": "tras_cierre",
-    "sequence": 1
+  "CSX-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "desconocida",
+    "sequence": 0
   },
   "CTAS-2026-Q4@trading-calendars": {
     "fecha": "2026-12-17",
-    "franja": "desconocida",
-    "sequence": 0
+    "franja": "antes_apertura",
+    "sequence": 1
   },
   "CTOS-2026-Q4@trading-calendars": {
     "fecha": "2027-03-10",
     "franja": "desconocida",
     "sequence": 0
   },
+  "CUBI-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "CVBF-2026-Q4@trading-calendars": {
     "fecha": "2027-01-20",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "CVLT-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "CVSA-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "CVX-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -399,23 +619,18 @@
     "franja": "desconocida",
     "sequence": 0
   },
-  "DCI-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-02",
-    "franja": "antes_apertura",
-    "sequence": 1
-  },
   "DFTX-2026-Q4@trading-calendars": {
     "fecha": "2027-03-04",
     "franja": "desconocida",
     "sequence": 0
   },
-  "DG-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-03",
-    "franja": "antes_apertura",
-    "sequence": 1
-  },
   "DHI-2026-Q4@trading-calendars": {
     "fecha": "2027-01-19",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "DHR-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -429,28 +644,53 @@
     "franja": "desconocida",
     "sequence": 0
   },
-  "DOCU-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-03",
-    "franja": "tras_cierre",
-    "sequence": 1
-  },
-  "DOO-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-03",
+  "DOV-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
     "franja": "antes_apertura",
-    "sequence": 1
+    "sequence": 0
   },
   "DRI-2026-Q4@trading-calendars": {
     "fecha": "2026-12-18",
     "franja": "antes_apertura",
     "sequence": 1
   },
-  "DSGX-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-02",
-    "franja": "tras_cierre",
-    "sequence": 1
+  "DX-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-25",
+    "franja": "desconocida",
+    "sequence": 0
   },
-  "EPAC-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-16",
+  "EAT-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "EBC-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "EDU-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "EFSC-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-25",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "ELS-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "ELV-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "ENVA-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -461,6 +701,16 @@
   },
   "ERIC-2026-Q4@trading-calendars": {
     "fecha": "2027-01-22",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "EWBC-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "EXTR-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -480,12 +730,17 @@
     "sequence": 0
   },
   "FBP-2026-Q4@trading-calendars": {
-    "fecha": "2027-01-27",
+    "fecha": "2027-01-26",
     "franja": "desconocida",
-    "sequence": 0
+    "sequence": 1
   },
   "FCNCA-2026-Q4@trading-calendars": {
     "fecha": "2027-01-22",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "FCX-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -494,8 +749,38 @@
     "franja": "antes_apertura",
     "sequence": 1
   },
+  "FFBC-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "FFIN-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "FFIV-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "FHB-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "FHN-2026-Q4@trading-calendars": {
     "fecha": "2027-01-21",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "FIBK-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "FICO-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -504,18 +789,23 @@
     "franja": "desconocida",
     "sequence": 0
   },
-  "FIVE-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-02",
-    "franja": "tras_cierre",
-    "sequence": 1
-  },
   "FIZZ-2026-Q4@trading-calendars": {
     "fecha": "2026-12-10",
     "franja": "desconocida",
     "sequence": 0
   },
+  "FLG-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "FNB-2026-Q4@trading-calendars": {
     "fecha": "2027-01-19",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "FRME-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-25",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -529,8 +819,38 @@
     "franja": "desconocida",
     "sequence": 0
   },
+  "GBCI-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "GCMG-2026-Q4@trading-calendars": {
     "fecha": "2027-02-10",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "GD-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "GE-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "GEV-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "GGG-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-25",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "GIB-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -539,8 +859,23 @@
     "franja": "antes_apertura",
     "sequence": 1
   },
+  "GLW-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "GM-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "GME-2026-Q4@trading-calendars": {
     "fecha": "2026-12-08",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "GNTX-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -549,16 +884,6 @@
     "franja": "desconocida",
     "sequence": 0
   },
-  "GTLB-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-01",
-    "franja": "tras_cierre",
-    "sequence": 1
-  },
-  "GWRE-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-03",
-    "franja": "tras_cierre",
-    "sequence": 1
-  },
   "HAL-2026-Q4@trading-calendars": {
     "fecha": "2027-01-20",
     "franja": "desconocida",
@@ -566,6 +891,16 @@
   },
   "HASI-2026-Q4@trading-calendars": {
     "fecha": "2027-02-11",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "HBAN-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "HCA-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -584,28 +919,38 @@
     "franja": "desconocida",
     "sequence": 0
   },
+  "HLI-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "HOMB-2026-Q4@trading-calendars": {
     "fecha": "2027-01-13",
     "franja": "desconocida",
     "sequence": 0
   },
-  "HQY-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-01",
-    "franja": "tras_cierre",
-    "sequence": 1
+  "HONA-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
   },
   "HRB-2026-Q4@trading-calendars": {
     "fecha": "2027-02-02",
     "franja": "desconocida",
     "sequence": 0
   },
-  "HRL-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-03",
-    "franja": "antes_apertura",
-    "sequence": 1
-  },
   "HWC-2026-Q4@trading-calendars": {
     "fecha": "2027-01-19",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "HWKN-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "HXL-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -614,8 +959,18 @@
     "franja": "desconocida",
     "sequence": 0
   },
+  "IBM-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "IBN-2026-Q4@trading-calendars": {
     "fecha": "2027-01-15",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "IESC-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -624,15 +979,40 @@
     "franja": "desconocida",
     "sequence": 0
   },
+  "IMO-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "INDB-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "INFY-2026-Q4@trading-calendars": {
     "fecha": "2027-01-13",
     "franja": "desconocida",
     "sequence": 0
   },
-  "IOT-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-03",
-    "franja": "tras_cierre",
-    "sequence": 1
+  "INIO-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "INTC-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "ISRG-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "IVZ-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
   },
   "JBHT-2026-Q4@trading-calendars": {
     "fecha": "2027-01-21",
@@ -641,11 +1021,16 @@
   },
   "JBL-2026-Q4@trading-calendars": {
     "fecha": "2026-12-16",
-    "franja": "desconocida",
-    "sequence": 0
+    "franja": "antes_apertura",
+    "sequence": 1
   },
   "JEF-2026-Q4@trading-calendars": {
     "fecha": "2027-01-06",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "JMKE-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -655,9 +1040,9 @@
     "sequence": 0
   },
   "JPM-2026-Q4@trading-calendars": {
-    "fecha": "2027-01-12",
-    "franja": "desconocida",
-    "sequence": 1
+    "fecha": "2027-01-14",
+    "franja": "antes_apertura",
+    "sequence": 2
   },
   "KBH-2026-Q4@trading-calendars": {
     "fecha": "2026-12-17",
@@ -665,9 +1050,9 @@
     "sequence": 0
   },
   "KEN-2026-Q3@trading-calendars": {
-    "fecha": "2026-12-02",
+    "fecha": "2026-12-09",
     "franja": "desconocida",
-    "sequence": 0
+    "sequence": 1
   },
   "KEP-2026-Q3@trading-calendars": {
     "fecha": "2026-12-17",
@@ -681,6 +1066,11 @@
   },
   "KFY-2026-Q4@trading-calendars": {
     "fecha": "2026-12-08",
+    "franja": "antes_apertura",
+    "sequence": 1
+  },
+  "KMB-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -699,23 +1089,33 @@
     "franja": "desconocida",
     "sequence": 0
   },
-  "KR-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-03",
-    "franja": "antes_apertura",
-    "sequence": 1
-  },
-  "KT-2026-Q3@trading-calendars": {
-    "fecha": "2026-12-04",
-    "franja": "desconocida",
-    "sequence": 2
-  },
-  "LEN-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-15",
+  "LBRT-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
     "franja": "desconocida",
     "sequence": 0
   },
+  "LEN-2026-Q4@trading-calendars": {
+    "fecha": "2026-12-16",
+    "franja": "tras_cierre",
+    "sequence": 1
+  },
   "LEN.B-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-15",
+    "fecha": "2026-12-16",
+    "franja": "tras_cierre",
+    "sequence": 1
+  },
+  "LEVI-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "LFUS-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "LII-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -724,23 +1124,68 @@
     "franja": "desconocida",
     "sequence": 0
   },
+  "LOGI-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "LPL-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "LRCX-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "LRN-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "LSTR-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "LULU-2026-Q4@trading-calendars": {
     "fecha": "2026-12-08",
     "franja": "tras_cierre",
     "sequence": 1
+  },
+  "LUV-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "LVS-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
   },
   "LW-2026-Q4@trading-calendars": {
     "fecha": "2026-12-18",
     "franja": "desconocida",
     "sequence": 0
   },
-  "M-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-02",
-    "franja": "antes_apertura",
-    "sequence": 1
+  "LYB-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
+    "franja": "desconocida",
+    "sequence": 0
   },
-  "MAZE-2026-Q4@trading-calendars": {
-    "fecha": "2027-03-25",
+  "MANH-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "MBIN-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "MBLY-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -749,18 +1194,38 @@
     "franja": "desconocida",
     "sequence": 0
   },
+  "MCHB-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "MD-2026-Q4@trading-calendars": {
     "fecha": "2027-02-18",
     "franja": "desconocida",
     "sequence": 0
   },
-  "MDB-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-01",
-    "franja": "tras_cierre",
-    "sequence": 1
+  "META-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "MHO-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
   },
   "MIR-2026-Q4@trading-calendars": {
     "fecha": "2027-02-09",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "MKC-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "MKC.V-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -779,13 +1244,18 @@
     "franja": "desconocida",
     "sequence": 0
   },
-  "MRVL-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-01",
-    "franja": "tras_cierre",
-    "sequence": 1
+  "MOG.B-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
+    "franja": "desconocida",
+    "sequence": 0
   },
   "MS-2026-Q4@trading-calendars": {
     "fecha": "2027-01-21",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "MSCI-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -804,6 +1274,11 @@
     "franja": "desconocida",
     "sequence": 1
   },
+  "MTH-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "MTN-2026-Q4@trading-calendars": {
     "fecha": "2026-12-09",
     "franja": "tras_cierre",
@@ -813,6 +1288,11 @@
     "fecha": "2026-12-17",
     "franja": "tras_cierre",
     "sequence": 1
+  },
+  "MUR-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
   },
   "MWA-2026-Q4@trading-calendars": {
     "fecha": "2027-02-04",
@@ -824,15 +1304,20 @@
     "franja": "tras_cierre",
     "sequence": 0
   },
-  "NCNO-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-01",
-    "franja": "tras_cierre",
-    "sequence": 1
+  "NBTB-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-25",
+    "franja": "desconocida",
+    "sequence": 0
   },
   "NDSN-2026-Q4@trading-calendars": {
     "fecha": "2026-12-15",
     "franja": "tras_cierre",
     "sequence": 1
+  },
+  "NEE-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
   },
   "NEOG-2026-Q4@trading-calendars": {
     "fecha": "2027-01-14",
@@ -854,34 +1339,69 @@
     "franja": "desconocida",
     "sequence": 0
   },
+  "NG-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "NIC-2026-Q4@trading-calendars": {
     "fecha": "2027-01-19",
     "franja": "desconocida",
     "sequence": 0
-  },
-  "NIO-2026-Q3@trading-calendars": {
-    "fecha": "2026-12-01",
-    "franja": "antes_apertura",
-    "sequence": 1
   },
   "NKE-2026-Q4@trading-calendars": {
     "fecha": "2026-12-17",
     "franja": "tras_cierre",
     "sequence": 1
   },
+  "NLY-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "NMR-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "NOC-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "NOK-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "antes_apertura",
+    "sequence": 0
+  },
   "NOVT-2026-Q4@trading-calendars": {
     "fecha": "2027-02-23",
     "franja": "desconocida",
     "sequence": 0
   },
-  "NTAP-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-01",
-    "franja": "tras_cierre",
-    "sequence": 1
+  "NOW-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
   },
-  "NTSK-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-02",
-    "franja": "tras_cierre",
+  "NTRS-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "NUE-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-25",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "NVR-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "NWBI-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-25",
+    "franja": "desconocida",
     "sequence": 0
   },
   "NXE-2026-Q4@trading-calendars": {
@@ -889,10 +1409,10 @@
     "franja": "desconocida",
     "sequence": 0
   },
-  "OKTA-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-01",
-    "franja": "tras_cierre",
-    "sequence": 1
+  "NXT-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
   },
   "OLLI-2026-Q4@trading-calendars": {
     "fecha": "2026-12-08",
@@ -914,6 +1434,11 @@
     "franja": "tras_cierre",
     "sequence": 1
   },
+  "ORI-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "OTEX-2026-Q4@trading-calendars": {
     "fecha": "2027-02-04",
     "franja": "desconocida",
@@ -934,13 +1459,18 @@
     "franja": "desconocida",
     "sequence": 0
   },
-  "PATH-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-03",
-    "franja": "tras_cierre",
-    "sequence": 1
-  },
   "PAYX-2026-Q4@trading-calendars": {
     "fecha": "2026-12-18",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "PB-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "PCAR-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -954,6 +1484,36 @@
     "franja": "desconocida",
     "sequence": 0
   },
+  "PFS-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "PG-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "PGR-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "PHM-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "antes_apertura",
+    "sequence": 0
+  },
+  "PII-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "PKG-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "PL-2026-Q4@trading-calendars": {
     "fecha": "2026-12-10",
     "franja": "tras_cierre",
@@ -964,18 +1524,33 @@
     "franja": "desconocida",
     "sequence": 0
   },
-  "PNC-2026-Q4@trading-calendars": {
-    "fecha": "2027-01-15",
+  "PLXS-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
     "franja": "desconocida",
     "sequence": 0
+  },
+  "PNC-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-15",
+    "franja": "antes_apertura",
+    "sequence": 1
   },
   "PNFP-2026-Q4@trading-calendars": {
     "fecha": "2027-01-20",
     "franja": "desconocida",
     "sequence": 0
   },
+  "PPG-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "PRAX-2026-Q4@trading-calendars": {
     "fecha": "2027-02-25",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "PRK-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-25",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -986,16 +1561,6 @@
   },
   "PSMT-2026-Q4@trading-calendars": {
     "fecha": "2027-01-06",
-    "franja": "desconocida",
-    "sequence": 0
-  },
-  "PVH-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-03",
-    "franja": "antes_apertura",
-    "sequence": 1
-  },
-  "RBRK-2026-Q4@trading-calendars": {
-    "fecha": "2026-11-30",
     "franja": "tras_cierre",
     "sequence": 1
   },
@@ -1006,6 +1571,11 @@
   },
   "RDY-2026-Q4@trading-calendars": {
     "fecha": "2027-01-20",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "REGN-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -1024,13 +1594,13 @@
     "franja": "desconocida",
     "sequence": 0
   },
-  "RH-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-10",
+  "RIG-2026-Q4@trading-calendars": {
+    "fecha": "2027-02-18",
     "franja": "desconocida",
     "sequence": 0
   },
-  "RIG-2026-Q4@trading-calendars": {
-    "fecha": "2027-02-18",
+  "RJF-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -1044,25 +1614,30 @@
     "franja": "desconocida",
     "sequence": 0
   },
+  "RNST-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "ROP-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "RPM-2026-Q4@trading-calendars": {
     "fecha": "2027-01-14",
     "franja": "desconocida",
     "sequence": 0
   },
-  "RY-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-03",
-    "franja": "antes_apertura",
-    "sequence": 1
+  "RTX-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
   },
-  "S-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-03",
-    "franja": "tras_cierre",
-    "sequence": 1
-  },
-  "SAIC-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-03",
-    "franja": "antes_apertura",
-    "sequence": 1
+  "RYAAY-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-25",
+    "franja": "desconocida",
+    "sequence": 0
   },
   "SAIL-2026-Q4@trading-calendars": {
     "fecha": "2026-12-08",
@@ -1074,8 +1649,33 @@
     "franja": "desconocida",
     "sequence": 0
   },
+  "SANM-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-25",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "SBUX-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "SCCO-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "SCHW-2026-Q4@trading-calendars": {
     "fecha": "2027-01-20",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "SEIC-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "SF-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -1094,20 +1694,30 @@
     "franja": "desconocida",
     "sequence": 0
   },
-  "SIG-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-02",
-    "franja": "antes_apertura",
-    "sequence": 1
-  },
   "SLB-2026-Q4@trading-calendars": {
     "fecha": "2027-01-22",
     "franja": "desconocida",
     "sequence": 0
   },
-  "SNOW-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-02",
-    "franja": "tras_cierre",
-    "sequence": 1
+  "SLG-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "SLM-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "SMFG-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "SMG-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
   },
   "SNPS-2026-Q4@trading-calendars": {
     "fecha": "2026-12-08",
@@ -1124,13 +1734,38 @@
     "franja": "desconocida",
     "sequence": 0
   },
+  "SOFI-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "SPCX-2026-Q4@trading-calendars": {
     "fecha": "2027-01-19",
     "franja": "desconocida",
     "sequence": 0
   },
+  "SRCE-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "SSB-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "STLD-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-25",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "STT-2026-Q4@trading-calendars": {
     "fecha": "2027-01-15",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "STX-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -1144,15 +1779,25 @@
     "franja": "antes_apertura",
     "sequence": 0
   },
-  "TCOM-2026-Q3@trading-calendars": {
-    "fecha": "2026-12-01",
-    "franja": "tras_cierre",
-    "sequence": 2
+  "SYBT-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
   },
-  "TD-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-03",
+  "SYF-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "SYY-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "T-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
     "franja": "antes_apertura",
-    "sequence": 1
+    "sequence": 0
   },
   "TDY-2026-Q4@trading-calendars": {
     "fecha": "2027-01-20",
@@ -1161,6 +1806,11 @@
   },
   "TEL-2026-Q4@trading-calendars": {
     "fecha": "2027-01-20",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "TEVA-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -1199,6 +1849,21 @@
     "franja": "tras_cierre",
     "sequence": 1
   },
+  "TOP-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "TOWN-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "TRMK-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "TRV-2026-Q4@trading-calendars": {
     "fecha": "2027-01-20",
     "franja": "desconocida",
@@ -1209,15 +1874,15 @@
     "franja": "desconocida",
     "sequence": 0
   },
+  "TSLA-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "TSM-2026-Q4@trading-calendars": {
     "fecha": "2027-01-21",
     "franja": "desconocida",
     "sequence": 0
-  },
-  "TTAN-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-03",
-    "franja": "tras_cierre",
-    "sequence": 1
   },
   "TTC-2026-Q4@trading-calendars": {
     "fecha": "2026-12-16",
@@ -1229,8 +1894,23 @@
     "franja": "desconocida",
     "sequence": 0
   },
+  "TTEK-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "TTWO-2026-Q4@trading-calendars": {
     "fecha": "2027-02-09",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "TXN-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "TXT-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -1244,20 +1924,30 @@
     "franja": "desconocida",
     "sequence": 0
   },
+  "UBSI-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
+    "franja": "desconocida",
+    "sequence": 0
+  },
   "UCB-2026-Q4@trading-calendars": {
     "fecha": "2027-01-13",
     "franja": "desconocida",
     "sequence": 0
   },
   "UEC-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-09",
+    "fecha": "2026-12-10",
+    "franja": "antes_apertura",
+    "sequence": 1
+  },
+  "UMBF-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
     "franja": "desconocida",
     "sequence": 0
   },
-  "ULTA-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-03",
-    "franja": "tras_cierre",
-    "sequence": 1
+  "UMC-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
   },
   "UNF-2026-Q4@trading-calendars": {
     "fecha": "2027-01-06",
@@ -1270,7 +1960,22 @@
     "sequence": 1
   },
   "UNH-2026-Q4@trading-calendars": {
-    "fecha": "2027-01-12",
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 1
+  },
+  "UNP-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "UPS-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "URI-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -1294,23 +1999,28 @@
     "franja": "desconocida",
     "sequence": 0
   },
-  "VEEV-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-03",
-    "franja": "tras_cierre",
-    "sequence": 1
+  "VFC-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
   },
-  "VFS-2026-Q3@trading-calendars": {
-    "fecha": "2026-12-02",
+  "VIAV-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "VLO-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-28",
     "franja": "antes_apertura",
-    "sequence": 1
+    "sequence": 0
   },
-  "VSXY-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-03",
-    "franja": "antes_apertura",
-    "sequence": 1
+  "VZ-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
+    "franja": "desconocida",
+    "sequence": 0
   },
-  "WAFD-2026-Q4@trading-calendars": {
-    "fecha": "2027-01-21",
+  "WAL-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-25",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -1330,12 +2040,17 @@
     "sequence": 0
   },
   "WLY-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-03",
-    "franja": "desconocida",
-    "sequence": 0
+    "fecha": "2026-12-08",
+    "franja": "antes_apertura",
+    "sequence": 1
   },
   "WLYB-2026-Q4@trading-calendars": {
-    "fecha": "2026-12-03",
+    "fecha": "2026-12-08",
+    "franja": "antes_apertura",
+    "sequence": 1
+  },
+  "WM-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-27",
     "franja": "desconocida",
     "sequence": 0
   },
@@ -1343,6 +2058,31 @@
     "fecha": "2026-12-15",
     "franja": "tras_cierre",
     "sequence": 1
+  },
+  "WRB-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-25",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "WS-2026-Q4@trading-calendars": {
+    "fecha": "2026-12-16",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "WSBC-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-26",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "WSFS-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-25",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "WT-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
+    "franja": "desconocida",
+    "sequence": 0
   },
   "WTFC-2026-Q4@trading-calendars": {
     "fecha": "2027-01-19",
@@ -1356,6 +2096,11 @@
   },
   "XENE-2026-Q4@trading-calendars": {
     "fecha": "2027-03-01",
+    "franja": "desconocida",
+    "sequence": 0
+  },
+  "XOM-2026-Q4@trading-calendars": {
+    "fecha": "2027-01-29",
     "franja": "desconocida",
     "sequence": 0
   },
